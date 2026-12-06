@@ -1,0 +1,34 @@
+{
+  "catalogVersion": "2026-11-19.1",
+  "generatorVersion": "1.1.0",
+  "gameVersion": "1.21.11",
+  "protocolVersion": "1.0.0",
+  "contentStatus": "declared",
+  "sources": {
+    "serverJar": {
+      "path": "local-test/server/versions/1.21.11/server-1.21.11.jar",
+      "sha256": "ec47239a8de246335e1d54f6ac319bd35641778eb4b6a6da06372840d02fcebc"
+    }
+  },
+  "counts": {
+    "ruleEntries": 0,
+    "achievements": 99,
+    "directScored": 0,
+    "conditionalScored": 0,
+    "nonScoring": 0,
+    "nominalScore": 0,
+    "criteriaFiles": 99,
+    "criteria": 194,
+    "requirementMembers": 194,
+    "declaredRoutes": 3,
+    "declaredStages": 5,
+    "verifiedAchievements": 0
+  },
+  "status": {
+    "catalog": "declared",
+    "criteria": "declared",
+    "resourceRoute": "declared",
+    "execution": "declared",
+    "liveVerification": "declared"
+  }
+}

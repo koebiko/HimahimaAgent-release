@@ -1,0 +1,14 @@
+{
+  "purpose": "Configuration ceilings for three serial single-goal pilots; does not start jobs or certify calibrated runtime.",
+  "sources": {
+    "taskBudgets": "docs/superpowers/plans/2026-11-15-task-engine-first-delivery.md: bounded first-delivery pilots",
+    "setupBudget": "benchmarks/minecraft/src/runner.js: setupTimeoutMs default 300000",
+    "cleanupBudget": "benchmarks/minecraft/src/runner.js: stop, close, finalize each default 45000; total 135000",
+    "executionPolicy": "One Minecraft server at a time, Java Xmx2G/ActiveProcessorCount=2; actual host RSS not estimated from heap cap. Rebind code/config/model identities before running."
+  },
+  "jobs": [
+    { "id": "v2-07-normal", "taskBudgetMs": 600000, "setupBudgetMs": 300000, "cleanupBudgetMs": 135000, "maxModelCalls": 0 },
+    { "id": "v2-13-normal", "taskBudgetMs": 120000, "setupBudgetMs": 300000, "cleanupBudgetMs": 135000, "maxModelCalls": 0 },
+    { "id": "v2-07-exception", "taskBudgetMs": 600000, "setupBudgetMs": 300000, "cleanupBudgetMs": 135000, "maxModelCalls": 1 }
+  ]
+}

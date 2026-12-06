@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": "iron-pickaxe-fixture-smoke-decider4b",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "jevModel": "decider-4b",
+    "timeoutMs": 480000,
+    "checkpointIntervalMs": 60000
+  },
+  "execution": { "concurrency": 1, "onFailure": "stop", "observerMode": true },
+  "experiments": [
+    { "id": "fixture-smoke" }
+  ]
+}

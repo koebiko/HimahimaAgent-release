@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.mcbot.fabricclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "WindowGlErrorMixin",
+    "MouseCursorGrabMixin",
+    "IntegratedServerLanTrustMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

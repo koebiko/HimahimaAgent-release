@@ -1,0 +1,648 @@
+[
+  {
+    "context": {
+      "schemaVersion": "1.0.0",
+      "id": "iron-pickaxe:exception_replan",
+      "kind": "exception_replan",
+      "trigger": "exception_replan:fixture-only",
+      "promptVersion": "exception_replan-v1",
+      "scope": {
+        "worldId": "fixture-world",
+        "sessionId": "fixture-session",
+        "runId": "iron-pickaxe:run"
+      },
+      "planRevision": 1,
+      "factRevision": 1,
+      "eventSequence": 3,
+      "problemFingerprint": "iron-pickaxe:exception_replan:semantic-v1",
+      "achievementId": "iron-pickaxe:goal",
+      "stageId": "iron-pickaxe:stage",
+      "completion": {
+        "kind": "all",
+        "conditions": [
+          {
+            "kind": "item",
+            "item": "iron_pickaxe",
+            "quantity": 1,
+            "scope": "current"
+          },
+          {
+            "kind": "event",
+            "eventType": "crafted",
+            "subject": "iron_pickaxe",
+            "quantity": 1,
+            "scope": "run",
+            "sourceConstraint": null
+          }
+        ]
+      },
+      "evidenceIds": [
+        "iron-pickaxe:evidence"
+      ],
+      "budget": {
+        "runDeadlineAt": 180000,
+        "deadlineAt": 120000,
+        "maxAttempts": 2,
+        "maxModelCalls": 1,
+        "attemptsUsed": 0,
+        "modelCallsUsed": 0
+      },
+      "constraints": {
+        "sourceConstraints": [],
+        "safetyRules": [
+          "No new action during stop, danger, reconciliation or expired budget."
+        ],
+        "forbiddenCandidateIds": [],
+        "unknownFactIds": [],
+        "inProcessFactIds": [],
+        "reservationIds": [
+          "iron-pickaxe:reservation"
+        ]
+      },
+      "resources": [
+        {
+          "subject": "iron_ingot",
+          "knowledge": "known",
+          "availableQuantity": 0,
+          "inProcessQuantity": 0,
+          "reservedQuantity": 3,
+          "factIds": [
+            "iron-pickaxe:inventory"
+          ],
+          "evidenceIds": [
+            "iron-pickaxe:evidence"
+          ]
+        },
+        {
+          "subject": "minecraft:iron_pickaxe",
+          "knowledge": "known",
+          "availableQuantity": 0,
+          "inProcessQuantity": 0,
+          "reservedQuantity": 0,
+          "factIds": [],
+          "evidenceIds": []
+        }
+      ],
+      "candidates": [
+        {
+          "id": "synthetic-north",
+          "kind": "revision",
+          "targetId": "iron-pickaxe:stage",
+          "summary": "north",
+          "requiredCapabilities": [
+            "skill:craft"
+          ],
+          "proposal": {
+            "completion": {
+              "kind": "all",
+              "conditions": [
+                {
+                  "kind": "item",
+                  "item": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "current"
+                },
+                {
+                  "kind": "event",
+                  "eventType": "crafted",
+                  "subject": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "run",
+                  "sourceConstraint": null
+                }
+              ]
+            },
+            "exitCondition": null,
+            "sourceConstraints": [],
+            "retainResources": [
+              {
+                "item": "iron_ingot",
+                "quantity": 3
+              }
+            ],
+            "budget": {
+              "runDeadlineAt": 180000,
+              "deadlineAt": 120000,
+              "maxAttempts": 2,
+              "maxModelCalls": 1,
+              "attemptsUsed": 0,
+              "modelCallsUsed": 0
+            }
+          },
+          "goal": null
+        },
+        {
+          "id": "synthetic-east",
+          "kind": "revision",
+          "targetId": "iron-pickaxe:stage",
+          "summary": "east",
+          "requiredCapabilities": [
+            "skill:craft"
+          ],
+          "proposal": {
+            "completion": {
+              "kind": "all",
+              "conditions": [
+                {
+                  "kind": "item",
+                  "item": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "current"
+                },
+                {
+                  "kind": "event",
+                  "eventType": "crafted",
+                  "subject": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "run",
+                  "sourceConstraint": null
+                }
+              ]
+            },
+            "exitCondition": null,
+            "sourceConstraints": [],
+            "retainResources": [
+              {
+                "item": "iron_ingot",
+                "quantity": 3
+              }
+            ],
+            "budget": {
+              "runDeadlineAt": 180000,
+              "deadlineAt": 120000,
+              "maxAttempts": 2,
+              "maxModelCalls": 1,
+              "attemptsUsed": 0,
+              "modelCallsUsed": 0
+            }
+          },
+          "goal": null
+        },
+        {
+          "id": "synthetic-west",
+          "kind": "revision",
+          "targetId": "iron-pickaxe:stage",
+          "summary": "west",
+          "requiredCapabilities": [
+            "skill:craft"
+          ],
+          "proposal": {
+            "completion": {
+              "kind": "all",
+              "conditions": [
+                {
+                  "kind": "item",
+                  "item": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "current"
+                },
+                {
+                  "kind": "event",
+                  "eventType": "crafted",
+                  "subject": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "run",
+                  "sourceConstraint": null
+                }
+              ]
+            },
+            "exitCondition": null,
+            "sourceConstraints": [],
+            "retainResources": [
+              {
+                "item": "iron_ingot",
+                "quantity": 3
+              }
+            ],
+            "budget": {
+              "runDeadlineAt": 180000,
+              "deadlineAt": 120000,
+              "maxAttempts": 2,
+              "maxModelCalls": 1,
+              "attemptsUsed": 0,
+              "modelCallsUsed": 0
+            }
+          },
+          "goal": null
+        }
+      ],
+      "projection": {
+        "stage": null,
+        "exception": {
+          "activePath": [
+            "iron-pickaxe:node"
+          ],
+          "failure": "Hypothetical verified game blockage after bounded recovery.",
+          "attemptedCandidateIds": [],
+          "forbiddenRetryConditions": [
+            "Do not repeat an unchanged failed route."
+          ]
+        },
+        "macro": null
+      },
+      "diagnostics": {
+        "retained": [
+          "completion",
+          "constraints",
+          "candidates"
+        ],
+        "omitted": [
+          "full_history"
+        ],
+        "inputTokens": 1000,
+        "tokenCounting": "synthetic fixture estimate, not tokenizer output",
+        "maxInputTokens": 2000
+      }
+    },
+    "capturedAt": 2000,
+    "modelData": {
+      "mode": "competition",
+      "rawFacts": {
+        "inventory": {},
+        "position": {
+          "x": 1,
+          "y": 64,
+          "z": 0,
+          "dimension": "minecraft:overworld"
+        },
+        "observations": [
+          {
+            "eventId": "inventory",
+            "query": "inventory",
+            "outcome": "known"
+          },
+          {
+            "eventId": "search",
+            "query": "find_blocks",
+            "types": [
+              "minecraft:oak_log"
+            ],
+            "origin": {
+              "pos": [
+                3,
+                64,
+                0
+              ]
+            },
+            "radius": 8,
+            "outcome": "known",
+            "total": 0
+          }
+        ],
+        "inventoryObservations": [
+          {
+            "eventId": "inventory",
+            "counts": {}
+          }
+        ]
+      },
+      "operations": [
+        {
+          "leaf": {
+            "kind": "navigate",
+            "pos": [
+              3,
+              64,
+              0
+            ]
+          },
+          "receipt": {
+            "status": "failed",
+            "error": {
+              "code": "path_not_found"
+            }
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "runId": "synthetic-context-0",
+      "source": "constructed test scenario"
+    },
+    "generationParameters": {},
+    "baseline": null
+  },
+  {
+    "context": {
+      "schemaVersion": "1.0.0",
+      "id": "iron-pickaxe:exception_replan",
+      "kind": "exception_replan",
+      "trigger": "exception_replan:fixture-only",
+      "promptVersion": "exception_replan-v1",
+      "scope": {
+        "worldId": "fixture-world",
+        "sessionId": "fixture-session",
+        "runId": "iron-pickaxe:run"
+      },
+      "planRevision": 1,
+      "factRevision": 1,
+      "eventSequence": 3,
+      "problemFingerprint": "iron-pickaxe:exception_replan:semantic-v1",
+      "achievementId": "iron-pickaxe:goal",
+      "stageId": "iron-pickaxe:stage",
+      "completion": {
+        "kind": "all",
+        "conditions": [
+          {
+            "kind": "item",
+            "item": "iron_pickaxe",
+            "quantity": 1,
+            "scope": "current"
+          },
+          {
+            "kind": "event",
+            "eventType": "crafted",
+            "subject": "iron_pickaxe",
+            "quantity": 1,
+            "scope": "run",
+            "sourceConstraint": null
+          }
+        ]
+      },
+      "evidenceIds": [
+        "iron-pickaxe:evidence"
+      ],
+      "budget": {
+        "runDeadlineAt": 180000,
+        "deadlineAt": 120000,
+        "maxAttempts": 2,
+        "maxModelCalls": 1,
+        "attemptsUsed": 0,
+        "modelCallsUsed": 0
+      },
+      "constraints": {
+        "sourceConstraints": [],
+        "safetyRules": [
+          "No new action during stop, danger, reconciliation or expired budget."
+        ],
+        "forbiddenCandidateIds": [],
+        "unknownFactIds": [],
+        "inProcessFactIds": [],
+        "reservationIds": [
+          "iron-pickaxe:reservation"
+        ]
+      },
+      "resources": [
+        {
+          "subject": "iron_ingot",
+          "knowledge": "known",
+          "availableQuantity": 0,
+          "inProcessQuantity": 0,
+          "reservedQuantity": 3,
+          "factIds": [
+            "iron-pickaxe:inventory"
+          ],
+          "evidenceIds": [
+            "iron-pickaxe:evidence"
+          ]
+        },
+        {
+          "subject": "minecraft:iron_pickaxe",
+          "knowledge": "known",
+          "availableQuantity": 0,
+          "inProcessQuantity": 0,
+          "reservedQuantity": 0,
+          "factIds": [],
+          "evidenceIds": []
+        }
+      ],
+      "candidates": [
+        {
+          "id": "synthetic-north",
+          "kind": "revision",
+          "targetId": "iron-pickaxe:stage",
+          "summary": "north",
+          "requiredCapabilities": [
+            "skill:craft"
+          ],
+          "proposal": {
+            "completion": {
+              "kind": "all",
+              "conditions": [
+                {
+                  "kind": "item",
+                  "item": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "current"
+                },
+                {
+                  "kind": "event",
+                  "eventType": "crafted",
+                  "subject": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "run",
+                  "sourceConstraint": null
+                }
+              ]
+            },
+            "exitCondition": null,
+            "sourceConstraints": [],
+            "retainResources": [
+              {
+                "item": "iron_ingot",
+                "quantity": 3
+              }
+            ],
+            "budget": {
+              "runDeadlineAt": 180000,
+              "deadlineAt": 120000,
+              "maxAttempts": 2,
+              "maxModelCalls": 1,
+              "attemptsUsed": 0,
+              "modelCallsUsed": 0
+            }
+          },
+          "goal": null
+        },
+        {
+          "id": "synthetic-east",
+          "kind": "revision",
+          "targetId": "iron-pickaxe:stage",
+          "summary": "east",
+          "requiredCapabilities": [
+            "skill:craft"
+          ],
+          "proposal": {
+            "completion": {
+              "kind": "all",
+              "conditions": [
+                {
+                  "kind": "item",
+                  "item": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "current"
+                },
+                {
+                  "kind": "event",
+                  "eventType": "crafted",
+                  "subject": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "run",
+                  "sourceConstraint": null
+                }
+              ]
+            },
+            "exitCondition": null,
+            "sourceConstraints": [],
+            "retainResources": [
+              {
+                "item": "iron_ingot",
+                "quantity": 3
+              }
+            ],
+            "budget": {
+              "runDeadlineAt": 180000,
+              "deadlineAt": 120000,
+              "maxAttempts": 2,
+              "maxModelCalls": 1,
+              "attemptsUsed": 0,
+              "modelCallsUsed": 0
+            }
+          },
+          "goal": null
+        },
+        {
+          "id": "synthetic-west",
+          "kind": "revision",
+          "targetId": "iron-pickaxe:stage",
+          "summary": "west",
+          "requiredCapabilities": [
+            "skill:craft"
+          ],
+          "proposal": {
+            "completion": {
+              "kind": "all",
+              "conditions": [
+                {
+                  "kind": "item",
+                  "item": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "current"
+                },
+                {
+                  "kind": "event",
+                  "eventType": "crafted",
+                  "subject": "iron_pickaxe",
+                  "quantity": 1,
+                  "scope": "run",
+                  "sourceConstraint": null
+                }
+              ]
+            },
+            "exitCondition": null,
+            "sourceConstraints": [],
+            "retainResources": [
+              {
+                "item": "iron_ingot",
+                "quantity": 3
+              }
+            ],
+            "budget": {
+              "runDeadlineAt": 180000,
+              "deadlineAt": 120000,
+              "maxAttempts": 2,
+              "maxModelCalls": 1,
+              "attemptsUsed": 0,
+              "modelCallsUsed": 0
+            }
+          },
+          "goal": null
+        }
+      ],
+      "projection": {
+        "stage": null,
+        "exception": {
+          "activePath": [
+            "iron-pickaxe:node"
+          ],
+          "failure": "Hypothetical verified game blockage after bounded recovery.",
+          "attemptedCandidateIds": [],
+          "forbiddenRetryConditions": [
+            "Do not repeat an unchanged failed route."
+          ]
+        },
+        "macro": null
+      },
+      "diagnostics": {
+        "retained": [
+          "completion",
+          "constraints",
+          "candidates"
+        ],
+        "omitted": [
+          "full_history"
+        ],
+        "inputTokens": 1000,
+        "tokenCounting": "synthetic fixture estimate, not tokenizer output",
+        "maxInputTokens": 2000
+      }
+    },
+    "capturedAt": 2000,
+    "modelData": {
+      "mode": "competition",
+      "rawFacts": {
+        "inventory": {},
+        "position": {
+          "x": 2,
+          "y": 64,
+          "z": 0,
+          "dimension": "minecraft:overworld"
+        },
+        "observations": [
+          {
+            "eventId": "inventory",
+            "query": "inventory",
+            "outcome": "known"
+          },
+          {
+            "eventId": "search",
+            "query": "find_blocks",
+            "types": [
+              "minecraft:oak_log"
+            ],
+            "origin": {
+              "pos": [
+                3,
+                64,
+                0
+              ]
+            },
+            "radius": 8,
+            "outcome": "known",
+            "total": 0
+          }
+        ],
+        "inventoryObservations": [
+          {
+            "eventId": "inventory",
+            "counts": {}
+          }
+        ]
+      },
+      "operations": [
+        {
+          "leaf": {
+            "kind": "navigate",
+            "pos": [
+              3,
+              64,
+              0
+            ]
+          },
+          "receipt": {
+            "status": "failed",
+            "error": {
+              "code": "path_not_found"
+            }
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "runId": "synthetic-context-1",
+      "source": "constructed test scenario"
+    },
+    "generationParameters": {},
+    "baseline": null
+  }
+]

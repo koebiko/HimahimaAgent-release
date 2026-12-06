@@ -1,0 +1,181 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "id": "stage:story/smelt_iron",
+    "achievementId": "minecraft:story/smelt_iron",
+    "templateId": "template:resource-item-target",
+    "contentStatus": "declared",
+    "completion": {
+      "kind": "item",
+      "item": "minecraft:iron_ingot",
+      "quantity": 1,
+      "scope": "current"
+    },
+    "exitCondition": null,
+    "requiredCapabilities": [],
+    "methodIds": [],
+    "sourceConstraints": [],
+    "sources": [
+      {
+        "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/smelt_iron.json",
+        "revision": "sha256:445896f758b52340541eb75963fd0ab71916b286f1736fbcb011828fb749317b",
+        "license": null,
+        "adaptation": "Obtain an iron ingot; the advancement's original inventory criterion remains authoritative."
+      },
+      {
+        "document": "docs/project/m1-m9-delivery-design-2026-11-16.md",
+        "revision": "sha256:b64d8f882a29b011aaf4fd364260644f3c9a0e2b62fe8a644dea55e2743a9f12",
+        "license": null,
+        "adaptation": "Declared route target follows the first resource-chain scope; no execution claim is made."
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "id": "stage:story/iron_tools",
+    "achievementId": "minecraft:story/iron_tools",
+    "templateId": "template:resource-item-target",
+    "contentStatus": "declared",
+    "completion": {
+      "kind": "item",
+      "item": "minecraft:iron_pickaxe",
+      "quantity": 1,
+      "scope": "current"
+    },
+    "exitCondition": null,
+    "requiredCapabilities": [],
+    "methodIds": [],
+    "sourceConstraints": [],
+    "sources": [
+      {
+        "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/iron_tools.json",
+        "revision": "sha256:7f06b1ae25cc61b4ed8f8d9378144ba52358da135b2b10c647b355bc82bfcf06",
+        "license": null,
+        "adaptation": "Use an iron pickaxe as the declared route target; preserve the vanilla criterion as imported."
+      },
+      {
+        "document": "docs/project/m1-m9-delivery-design-2026-11-16.md",
+        "revision": "sha256:b64d8f882a29b011aaf4fd364260644f3c9a0e2b62fe8a644dea55e2743a9f12",
+        "license": null,
+        "adaptation": "Declared route target follows the first resource-chain scope; no execution claim is made."
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "id": "stage:story/obtain_armor",
+    "achievementId": "minecraft:story/obtain_armor",
+    "templateId": "template:resource-item-target",
+    "contentStatus": "declared",
+    "completion": {
+      "kind": "item",
+      "item": "minecraft:iron_boots",
+      "quantity": 1,
+      "scope": "current"
+    },
+    "exitCondition": null,
+    "requiredCapabilities": [],
+    "methodIds": [],
+    "sourceConstraints": [],
+    "sources": [
+      {
+        "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/obtain_armor.json",
+        "revision": "sha256:9620d2bfbc1dda4fc06c82d56c5742903989b43272040cf3878121648ab9ad12",
+        "license": null,
+        "adaptation": "Use iron boots as one chosen route target; vanilla requirements retain all four armor alternatives."
+      },
+      {
+        "document": "docs/project/m1-m9-delivery-design-2026-11-16.md",
+        "revision": "sha256:b64d8f882a29b011aaf4fd364260644f3c9a0e2b62fe8a644dea55e2743a9f12",
+        "license": null,
+        "adaptation": "Declared route target follows the first resource-chain scope; no execution claim is made."
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "id": "stage:story/mine_diamond",
+    "achievementId": "minecraft:story/mine_diamond",
+    "templateId": "template:resource-item-target",
+    "contentStatus": "declared",
+    "completion": {
+      "kind": "item",
+      "item": "minecraft:diamond",
+      "quantity": 1,
+      "scope": "current"
+    },
+    "exitCondition": null,
+    "requiredCapabilities": [],
+    "methodIds": [],
+    "sourceConstraints": [],
+    "sources": [
+      {
+        "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/pre_tool.json",
+        "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+        "license": "MIT",
+        "adaptation": "Diamond mining tool prerequisite (iron_pickaxe) converted to a declared stage target."
+      },
+      {
+        "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/func.json",
+        "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+        "license": "MIT",
+        "adaptation": "func.json routes diamond to the mine family; the declared target follows this acquisition route."
+      },
+      {
+        "document": "docs/project/odyssey-skill-library-integration-2026-11-19.md",
+        "revision": "sha256:37ba522575bec438146112bcfa7fbb22e26bd7df7ea2d10c8cb886b1714dda32",
+        "license": null,
+        "adaptation": "Conversion contract for the Odyssey import batches; no execution claim is made."
+      },
+      {
+        "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/mine_diamond.json",
+        "revision": "sha256:68196cd79ca6fee7d2973b97a8851450e00e5ea3bdb60dd3bcea36e9c2445661",
+        "license": null,
+        "adaptation": "Original 1.21.11 advancement JSON; the original inventory criterion remains authoritative."
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "id": "stage:story/shiny_gear",
+    "achievementId": "minecraft:story/shiny_gear",
+    "templateId": "template:resource-item-target",
+    "contentStatus": "declared",
+    "completion": {
+      "kind": "item",
+      "item": "minecraft:diamond_boots",
+      "quantity": 1,
+      "scope": "current"
+    },
+    "exitCondition": null,
+    "requiredCapabilities": [],
+    "methodIds": [],
+    "sourceConstraints": [],
+    "sources": [
+      {
+        "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/pre_item.json",
+        "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+        "license": "MIT",
+        "adaptation": "Diamond boots recipe from pre_item.json (four diamonds, crafting table required) converted to a declared stage target."
+      },
+      {
+        "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/func.json",
+        "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+        "license": "MIT",
+        "adaptation": "func.json routes diamond_boots to the craft family; the declared target follows this acquisition route."
+      },
+      {
+        "document": "docs/project/odyssey-skill-library-integration-2026-11-19.md",
+        "revision": "sha256:37ba522575bec438146112bcfa7fbb22e26bd7df7ea2d10c8cb886b1714dda32",
+        "license": null,
+        "adaptation": "Conversion contract for the Odyssey import batches; no execution claim is made."
+      },
+      {
+        "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/shiny_gear.json",
+        "revision": "sha256:65aac556246759c56690bfac86611df1b03ef23176352c5bcbf3722f1db1f41c",
+        "license": null,
+        "adaptation": "Original 1.21.11 advancement JSON; the vanilla criterion retains all four diamond armor alternatives (helmet, chestplate, leggings, boots)."
+      }
+    ]
+  }
+]

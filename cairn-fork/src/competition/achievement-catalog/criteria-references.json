@@ -1,0 +1,497 @@
+{
+  "minecraft:story/cure_zombie_villager": {
+    "path": "criteria/story/cure_zombie_villager.json",
+    "sha256": "49ebb104bde20347b60971aec79d5d734ca60bed8d08fd7fb77091974d040ff5",
+    "archiveEntry": "data/minecraft/advancement/story/cure_zombie_villager.json"
+  },
+  "minecraft:story/enter_the_end": {
+    "path": "criteria/story/enter_the_end.json",
+    "sha256": "e44a07987507e1b6f0ee059591cb1ae40d4f6b1c4fd6affeb2d72c9f83495f95",
+    "archiveEntry": "data/minecraft/advancement/story/enter_the_end.json"
+  },
+  "minecraft:story/follow_ender_eye": {
+    "path": "criteria/story/follow_ender_eye.json",
+    "sha256": "a302dacbea66ba37128b59cfba38dfbf5eeb90648c34994cc7db6d79c97f5590",
+    "archiveEntry": "data/minecraft/advancement/story/follow_ender_eye.json"
+  },
+  "minecraft:story/shiny_gear": {
+    "path": "criteria/story/shiny_gear.json",
+    "sha256": "65aac556246759c56690bfac86611df1b03ef23176352c5bcbf3722f1db1f41c",
+    "archiveEntry": "data/minecraft/advancement/story/shiny_gear.json"
+  },
+  "minecraft:story/enchant_item": {
+    "path": "criteria/story/enchant_item.json",
+    "sha256": "398ccccf8eb901266893b9f78d078a8887329d6624bb84ab8d88e02609cc844d",
+    "archiveEntry": "data/minecraft/advancement/story/enchant_item.json"
+  },
+  "minecraft:story/enter_the_nether": {
+    "path": "criteria/story/enter_the_nether.json",
+    "sha256": "d8958a8995fa20b65f208fc8856cb1fc8153708cc6e2645329a8249edac09ef4",
+    "archiveEntry": "data/minecraft/advancement/story/enter_the_nether.json"
+  },
+  "minecraft:story/deflect_arrow": {
+    "path": "criteria/story/deflect_arrow.json",
+    "sha256": "74def633e0611c9b6919022c5c0dcfc9671ac6179478657d5889512e64240027",
+    "archiveEntry": "data/minecraft/advancement/story/deflect_arrow.json"
+  },
+  "minecraft:story/form_obsidian": {
+    "path": "criteria/story/form_obsidian.json",
+    "sha256": "e7f0890f9588bee8d5c8709f2e3d9ccd9cec737589979dcd9601e6c121b51214",
+    "archiveEntry": "data/minecraft/advancement/story/form_obsidian.json"
+  },
+  "minecraft:story/lava_bucket": {
+    "path": "criteria/story/lava_bucket.json",
+    "sha256": "a9dee11a5e743cf55aca39688951a84ddc72de8351d8b4b6ccb415e0e574f09c",
+    "archiveEntry": "data/minecraft/advancement/story/lava_bucket.json"
+  },
+  "minecraft:story/mine_diamond": {
+    "path": "criteria/story/mine_diamond.json",
+    "sha256": "68196cd79ca6fee7d2973b97a8851450e00e5ea3bdb60dd3bcea36e9c2445661",
+    "archiveEntry": "data/minecraft/advancement/story/mine_diamond.json"
+  },
+  "minecraft:story/iron_tools": {
+    "path": "criteria/story/iron_tools.json",
+    "sha256": "7f06b1ae25cc61b4ed8f8d9378144ba52358da135b2b10c647b355bc82bfcf06",
+    "archiveEntry": "data/minecraft/advancement/story/iron_tools.json"
+  },
+  "minecraft:story/mine_stone": {
+    "path": "criteria/story/mine_stone.json",
+    "sha256": "a0c946a0f24d46e073627c7a477d966222e74b8094028889fbedaf7b472f14ae",
+    "archiveEntry": "data/minecraft/advancement/story/mine_stone.json"
+  },
+  "minecraft:story/obtain_armor": {
+    "path": "criteria/story/obtain_armor.json",
+    "sha256": "9620d2bfbc1dda4fc06c82d56c5742903989b43272040cf3878121648ab9ad12",
+    "archiveEntry": "data/minecraft/advancement/story/obtain_armor.json"
+  },
+  "minecraft:story/smelt_iron": {
+    "path": "criteria/story/smelt_iron.json",
+    "sha256": "445896f758b52340541eb75963fd0ab71916b286f1736fbcb011828fb749317b",
+    "archiveEntry": "data/minecraft/advancement/story/smelt_iron.json"
+  },
+  "minecraft:story/upgrade_tools": {
+    "path": "criteria/story/upgrade_tools.json",
+    "sha256": "9b861a4d529314655866684242d25e4159e08d808bed82d2d4d09a7fa7a5da4f",
+    "archiveEntry": "data/minecraft/advancement/story/upgrade_tools.json"
+  },
+  "minecraft:nether/all_effects": {
+    "path": "criteria/nether/all_effects.json",
+    "sha256": "70c63bb7c1e37dc66179dcb1cace7f482f13a1f30b2742176922bae7ea3f4614",
+    "archiveEntry": "data/minecraft/advancement/nether/all_effects.json"
+  },
+  "minecraft:nether/all_potions": {
+    "path": "criteria/nether/all_potions.json",
+    "sha256": "d837de8d7eaaab5ae61dbfc7cd8ddd78eef40092e489fa0aeb39c561357a8e65",
+    "archiveEntry": "data/minecraft/advancement/nether/all_potions.json"
+  },
+  "minecraft:nether/create_full_beacon": {
+    "path": "criteria/nether/create_full_beacon.json",
+    "sha256": "bf9e9ad0b89f2dda893592aeb0426a7265af2d829df8f0a608e5adb5dca5ca96",
+    "archiveEntry": "data/minecraft/advancement/nether/create_full_beacon.json"
+  },
+  "minecraft:nether/netherite_armor": {
+    "path": "criteria/nether/netherite_armor.json",
+    "sha256": "eaa31ca1234d7a0a93813a431ba59e62716e91ce93b0151c7253db7938a07406",
+    "archiveEntry": "data/minecraft/advancement/nether/netherite_armor.json"
+  },
+  "minecraft:nether/summon_wither": {
+    "path": "criteria/nether/summon_wither.json",
+    "sha256": "0f78786fc8ce73a1e045b11caaa64022488b783606591682737f0272beae2d5b",
+    "archiveEntry": "data/minecraft/advancement/nether/summon_wither.json"
+  },
+  "minecraft:nether/uneasy_alliance": {
+    "path": "criteria/nether/uneasy_alliance.json",
+    "sha256": "6b12605f7a1094e18c1937a42061b4565ef1bff6918679d5806b2601114ed63c",
+    "archiveEntry": "data/minecraft/advancement/nether/uneasy_alliance.json"
+  },
+  "minecraft:nether/create_beacon": {
+    "path": "criteria/nether/create_beacon.json",
+    "sha256": "8ab5faf68ff3d5a4aa87d385ac9f117d20c599ee784cc78a670dd5090262f3ac",
+    "archiveEntry": "data/minecraft/advancement/nether/create_beacon.json"
+  },
+  "minecraft:nether/get_wither_skull": {
+    "path": "criteria/nether/get_wither_skull.json",
+    "sha256": "adcfd4033e3ddbbba5677f3533519405fe651e8b7e506bf11856c2b466e2fed1",
+    "archiveEntry": "data/minecraft/advancement/nether/get_wither_skull.json"
+  },
+  "minecraft:nether/obtain_ancient_debris": {
+    "path": "criteria/nether/obtain_ancient_debris.json",
+    "sha256": "bf69d84dbdeb1d658e15511d9c26d34821d90e934b918da5a5ddab32b5835042",
+    "archiveEntry": "data/minecraft/advancement/nether/obtain_ancient_debris.json"
+  },
+  "minecraft:nether/ride_strider_in_overworld_lava": {
+    "path": "criteria/nether/ride_strider_in_overworld_lava.json",
+    "sha256": "5bcc2c04baee95467e47f2ec8592b442385fd1b63235e89749ee208c21d75ebd",
+    "archiveEntry": "data/minecraft/advancement/nether/ride_strider_in_overworld_lava.json"
+  },
+  "minecraft:nether/charge_respawn_anchor": {
+    "path": "criteria/nether/charge_respawn_anchor.json",
+    "sha256": "2a3ed8a7dc83e34d69c181bdbf34f3301fd464caf71d78091537c8f16ab7b1fb",
+    "archiveEntry": "data/minecraft/advancement/nether/charge_respawn_anchor.json"
+  },
+  "minecraft:nether/explore_nether": {
+    "path": "criteria/nether/explore_nether.json",
+    "sha256": "49b788f9563f6a7d6f4edb5da3c7120ce9d52cde99a9db5c12845bf56dce77b7",
+    "archiveEntry": "data/minecraft/advancement/nether/explore_nether.json"
+  },
+  "minecraft:nether/find_bastion": {
+    "path": "criteria/nether/find_bastion.json",
+    "sha256": "9024ca0d3ec938cad272c79735ba71e0f59ba7fd4dc3c0450e263850a05de62d",
+    "archiveEntry": "data/minecraft/advancement/nether/find_bastion.json"
+  },
+  "minecraft:nether/find_fortress": {
+    "path": "criteria/nether/find_fortress.json",
+    "sha256": "4db0803da1f5ccd2d001df019173a915c9367b4020c009fdf72301dc3c4d91a8",
+    "archiveEntry": "data/minecraft/advancement/nether/find_fortress.json"
+  },
+  "minecraft:nether/loot_bastion": {
+    "path": "criteria/nether/loot_bastion.json",
+    "sha256": "f5cd51d266b3d1121d58988e9aab81a52455b6aff58408d617e8f4f430d69808",
+    "archiveEntry": "data/minecraft/advancement/nether/loot_bastion.json"
+  },
+  "minecraft:nether/obtain_blaze_rod": {
+    "path": "criteria/nether/obtain_blaze_rod.json",
+    "sha256": "fe663d84477e168cf137dbbfa33232531c7cd4656570467d9d1f254c9ed76191",
+    "archiveEntry": "data/minecraft/advancement/nether/obtain_blaze_rod.json"
+  },
+  "minecraft:nether/ride_strider": {
+    "path": "criteria/nether/ride_strider.json",
+    "sha256": "655c1ebdbd871c46664179f37acb6b5fc13a56ada48cf41fa880025703aa8fee",
+    "archiveEntry": "data/minecraft/advancement/nether/ride_strider.json"
+  },
+  "minecraft:nether/brew_potion": {
+    "path": "criteria/nether/brew_potion.json",
+    "sha256": "4d1cafa6e76edc3a6e9ea393260079fb40a4c1b54c111b8a190802faa814bf24",
+    "archiveEntry": "data/minecraft/advancement/nether/brew_potion.json"
+  },
+  "minecraft:nether/obtain_crying_obsidian": {
+    "path": "criteria/nether/obtain_crying_obsidian.json",
+    "sha256": "af057c75819d5e8fcd34ef2cd9be911282bc6b344582cc59a345334237cd98e7",
+    "archiveEntry": "data/minecraft/advancement/nether/obtain_crying_obsidian.json"
+  },
+  "minecraft:nether/distract_piglin": {
+    "path": "criteria/nether/distract_piglin.json",
+    "sha256": "f10f7c07079e9ce2ebadb05263161da4362b0359dbbfb84ef01744213ee9d43e",
+    "archiveEntry": "data/minecraft/advancement/nether/distract_piglin.json"
+  },
+  "minecraft:end/elytra": {
+    "path": "criteria/end/elytra.json",
+    "sha256": "c608ad1927269cd2b72b7f83c8295635dff54aba98509ecc728e635b272e686c",
+    "archiveEntry": "data/minecraft/advancement/end/elytra.json"
+  },
+  "minecraft:end/find_end_city": {
+    "path": "criteria/end/find_end_city.json",
+    "sha256": "4f946f4a164a1f7602cb7976f40d2a417ecebb8e7e698e3be8c8ef250e51da99",
+    "archiveEntry": "data/minecraft/advancement/end/find_end_city.json"
+  },
+  "minecraft:end/levitate": {
+    "path": "criteria/end/levitate.json",
+    "sha256": "c19fb77d47b08be70d6cd401d867d09848c1c3c32ea468d48c70d2e3f9883f7f",
+    "archiveEntry": "data/minecraft/advancement/end/levitate.json"
+  },
+  "minecraft:end/enter_end_gateway": {
+    "path": "criteria/end/enter_end_gateway.json",
+    "sha256": "887f5f29c567f93bec8c37946cd8f6aaa919f03d7c64d2a20af6dda7e288ced3",
+    "archiveEntry": "data/minecraft/advancement/end/enter_end_gateway.json"
+  },
+  "minecraft:adventure/arbalistic": {
+    "path": "criteria/adventure/arbalistic.json",
+    "sha256": "6bebeac088b1cd3ff7a2d79c07f49ebdd38fb3ef2935f0986efabc9b6b56ba1a",
+    "archiveEntry": "data/minecraft/advancement/adventure/arbalistic.json"
+  },
+  "minecraft:adventure/hero_of_the_village": {
+    "path": "criteria/adventure/hero_of_the_village.json",
+    "sha256": "d5f2ea32f8e6d8d1f6e3cadb281d567b1e877d36a033b8416ff897b471f238df",
+    "archiveEntry": "data/minecraft/advancement/adventure/hero_of_the_village.json"
+  },
+  "minecraft:adventure/revaulting": {
+    "path": "criteria/adventure/revaulting.json",
+    "sha256": "6d6da34a83280bbacb9129e8d578778086086f075f29a08ae5bc626d7960fa87",
+    "archiveEntry": "data/minecraft/advancement/adventure/revaulting.json"
+  },
+  "minecraft:adventure/throw_trident": {
+    "path": "criteria/adventure/throw_trident.json",
+    "sha256": "fa7caf666bb737866aef46fd8e1501a19860fa82fc6b196591deca4423fd4809",
+    "archiveEntry": "data/minecraft/advancement/adventure/throw_trident.json"
+  },
+  "minecraft:adventure/totem_of_undying": {
+    "path": "criteria/adventure/totem_of_undying.json",
+    "sha256": "5b8c5fee16cbe579affc8c4e206165fe50636b87716e1cae64236bf9ab1e1c6d",
+    "archiveEntry": "data/minecraft/advancement/adventure/totem_of_undying.json"
+  },
+  "minecraft:adventure/trade_at_world_height": {
+    "path": "criteria/adventure/trade_at_world_height.json",
+    "sha256": "eb93e3b5a0eb9acbd6a08303354aaa342262d595ae19637a5fdf1ab72d0f8e26",
+    "archiveEntry": "data/minecraft/advancement/adventure/trade_at_world_height.json"
+  },
+  "minecraft:adventure/two_birds_one_arrow": {
+    "path": "criteria/adventure/two_birds_one_arrow.json",
+    "sha256": "197aeadad5d7feb2fc919fc1688a5633afbf46f842c5e3e95826a0f40dccb001",
+    "archiveEntry": "data/minecraft/advancement/adventure/two_birds_one_arrow.json"
+  },
+  "minecraft:adventure/craft_decorated_pot_using_only_sherds": {
+    "path": "criteria/adventure/craft_decorated_pot_using_only_sherds.json",
+    "sha256": "2986e838d64c5b752033c464e989fa0a92b96b3fbdbaddd3dfc032c06bf6b1d4",
+    "archiveEntry": "data/minecraft/advancement/adventure/craft_decorated_pot_using_only_sherds.json"
+  },
+  "minecraft:adventure/heart_transplanter": {
+    "path": "criteria/adventure/heart_transplanter.json",
+    "sha256": "3912c58584f4de5b479974e669a15eb9c36f6eae74b67cd8badd6be901a3b494",
+    "archiveEntry": "data/minecraft/advancement/adventure/heart_transplanter.json"
+  },
+  "minecraft:adventure/kill_mob_near_sculk_catalyst": {
+    "path": "criteria/adventure/kill_mob_near_sculk_catalyst.json",
+    "sha256": "309299d7018fbd40c628bdd410576adb1e6cd992f0f510cfc8ba3693bf24b347",
+    "archiveEntry": "data/minecraft/advancement/adventure/kill_mob_near_sculk_catalyst.json"
+  },
+  "minecraft:adventure/play_jukebox_in_meadows": {
+    "path": "criteria/adventure/play_jukebox_in_meadows.json",
+    "sha256": "4d8e03688918441c4d19fa5f89e537039b412d53f639e9c7690e2b67fd94ca01",
+    "archiveEntry": "data/minecraft/advancement/adventure/play_jukebox_in_meadows.json"
+  },
+  "minecraft:adventure/sniper_duel": {
+    "path": "criteria/adventure/sniper_duel.json",
+    "sha256": "5ab3f8a61fba8ccc7835e719dc47c9a89684fdec45dca069b42656febd066c9e",
+    "archiveEntry": "data/minecraft/advancement/adventure/sniper_duel.json"
+  },
+  "minecraft:adventure/summon_iron_golem": {
+    "path": "criteria/adventure/summon_iron_golem.json",
+    "sha256": "83d0f2426c9d5dd69ea8bcde59b5771eea3c6f27fad52594cd8adb31c094d247",
+    "archiveEntry": "data/minecraft/advancement/adventure/summon_iron_golem.json"
+  },
+  "minecraft:adventure/trim_with_any_armor_pattern": {
+    "path": "criteria/adventure/trim_with_any_armor_pattern.json",
+    "sha256": "2c6e909e130281c850246b8a4184d09e0630e7d5e8fbbc3f3e40baad60074466",
+    "archiveEntry": "data/minecraft/advancement/adventure/trim_with_any_armor_pattern.json"
+  },
+  "minecraft:adventure/under_lock_and_key": {
+    "path": "criteria/adventure/under_lock_and_key.json",
+    "sha256": "30cf1659940f7aeaedcabc5e878a3e4e2641444ba18232a72e58cbe4c739c250",
+    "archiveEntry": "data/minecraft/advancement/adventure/under_lock_and_key.json"
+  },
+  "minecraft:adventure/voluntary_exile": {
+    "path": "criteria/adventure/voluntary_exile.json",
+    "sha256": "41282308ac2eb9afedd0180f195d08b15441070ac9441bdd4cb8814ef6fdb579",
+    "archiveEntry": "data/minecraft/advancement/adventure/voluntary_exile.json"
+  },
+  "minecraft:adventure/who_needs_rockets": {
+    "path": "criteria/adventure/who_needs_rockets.json",
+    "sha256": "ac92a5d19ec0adbc8acad4d995f60fe84399ac9a71713b167a9776ecdf527d77",
+    "archiveEntry": "data/minecraft/advancement/adventure/who_needs_rockets.json"
+  },
+  "minecraft:adventure/avoid_vibration": {
+    "path": "criteria/adventure/avoid_vibration.json",
+    "sha256": "33fb4b0816fde043037c87e4d67a81cabf63ed196b4000d24bae7e54dd6c892c",
+    "archiveEntry": "data/minecraft/advancement/adventure/avoid_vibration.json"
+  },
+  "minecraft:adventure/brush_armadillo": {
+    "path": "criteria/adventure/brush_armadillo.json",
+    "sha256": "ab3a036bb9cfc6d973cc94942660c1e809feaac75464c17499ff9c79cca44342",
+    "archiveEntry": "data/minecraft/advancement/adventure/brush_armadillo.json"
+  },
+  "minecraft:adventure/bullseye": {
+    "path": "criteria/adventure/bullseye.json",
+    "sha256": "3e65ddfbadcbfdf70b472ffd369dd6ee133c9cc49a5672029b072216e028ff4f",
+    "archiveEntry": "data/minecraft/advancement/adventure/bullseye.json"
+  },
+  "minecraft:adventure/crafters_crafting_crafters": {
+    "path": "criteria/adventure/crafters_crafting_crafters.json",
+    "sha256": "5bbff9702388a91666693850b155582de396bcbecedc44ddbe814e2278151e07",
+    "archiveEntry": "data/minecraft/advancement/adventure/crafters_crafting_crafters.json"
+  },
+  "minecraft:adventure/lighten_up": {
+    "path": "criteria/adventure/lighten_up.json",
+    "sha256": "21ef0e66d3adef89fdedb7756aa152733322585306271f17879f8e8d02d5ad8b",
+    "archiveEntry": "data/minecraft/advancement/adventure/lighten_up.json"
+  },
+  "minecraft:adventure/minecraft_trials_edition": {
+    "path": "criteria/adventure/minecraft_trials_edition.json",
+    "sha256": "08c3438e65f54cd13cf210f3d37e38a7d1f187aa493fc776eac22cc847b6912b",
+    "archiveEntry": "data/minecraft/advancement/adventure/minecraft_trials_edition.json"
+  },
+  "minecraft:adventure/ol_betsy": {
+    "path": "criteria/adventure/ol_betsy.json",
+    "sha256": "f1b23cd1cf4b0cae21778e10c00d5289fc1d8e906e167b12281eebf5a11fbcbc",
+    "archiveEntry": "data/minecraft/advancement/adventure/ol_betsy.json"
+  },
+  "minecraft:adventure/read_power_of_chiseled_bookshelf": {
+    "path": "criteria/adventure/read_power_of_chiseled_bookshelf.json",
+    "sha256": "9c498900e6387122f0f82204ce9d6f4323ad1ef838093c9dd24528f101400ddb",
+    "archiveEntry": "data/minecraft/advancement/adventure/read_power_of_chiseled_bookshelf.json"
+  },
+  "minecraft:adventure/salvage_sherd": {
+    "path": "criteria/adventure/salvage_sherd.json",
+    "sha256": "4a73966cd8f8a64d52696e85945d8a142e109df3677d2a3cb61274d0736df31e",
+    "archiveEntry": "data/minecraft/advancement/adventure/salvage_sherd.json"
+  },
+  "minecraft:adventure/spyglass_at_ghast": {
+    "path": "criteria/adventure/spyglass_at_ghast.json",
+    "sha256": "816352de6fd58e578617bfe65f975d632c168c4da228ebd9cdd87128d5bf3aee",
+    "archiveEntry": "data/minecraft/advancement/adventure/spyglass_at_ghast.json"
+  },
+  "minecraft:adventure/spyglass_at_parrot": {
+    "path": "criteria/adventure/spyglass_at_parrot.json",
+    "sha256": "30be5fab2976db5bff7212a519594fd60510884f9d5930965b24f31a90362524",
+    "archiveEntry": "data/minecraft/advancement/adventure/spyglass_at_parrot.json"
+  },
+  "minecraft:adventure/trade": {
+    "path": "criteria/adventure/trade.json",
+    "sha256": "e135694759cc4bc85c351510502c1d316c66d292a72b8d61b35a3cf4741c051f",
+    "archiveEntry": "data/minecraft/advancement/adventure/trade.json"
+  },
+  "minecraft:adventure/use_lodestone": {
+    "path": "criteria/adventure/use_lodestone.json",
+    "sha256": "13346adf4194fbffa834d06152fbd0fa32af7845e147ff24edf47c8706bc6714",
+    "archiveEntry": "data/minecraft/advancement/adventure/use_lodestone.json"
+  },
+  "minecraft:adventure/walk_on_powder_snow_with_leather_boots": {
+    "path": "criteria/adventure/walk_on_powder_snow_with_leather_boots.json",
+    "sha256": "16390fef14223eecc9030a6024e04a9e0218c6911e695764a8b1b06ed3165648",
+    "archiveEntry": "data/minecraft/advancement/adventure/walk_on_powder_snow_with_leather_boots.json"
+  },
+  "minecraft:adventure/whos_the_pillager_now": {
+    "path": "criteria/adventure/whos_the_pillager_now.json",
+    "sha256": "74fbce8fc37922feb1b49f3692d479cc2c06c2064839c9e745c5ea77efde6304",
+    "archiveEntry": "data/minecraft/advancement/adventure/whos_the_pillager_now.json"
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "path": "criteria/adventure/kill_a_mob.json",
+    "sha256": "01c4bba783fb82e465612b9b066da46e15fbbf6245ce125fd73c52aed80f4ad5",
+    "archiveEntry": "data/minecraft/advancement/adventure/kill_a_mob.json"
+  },
+  "minecraft:adventure/shoot_arrow": {
+    "path": "criteria/adventure/shoot_arrow.json",
+    "sha256": "944694936f5cef355f5f7a69fb873508a1dc6f9bf22bd440bd4d7fc87a8831ed",
+    "archiveEntry": "data/minecraft/advancement/adventure/shoot_arrow.json"
+  },
+  "minecraft:adventure/sleep_in_bed": {
+    "path": "criteria/adventure/sleep_in_bed.json",
+    "sha256": "28810a2c006e306444967de02ab8f345c161bf2603bb680f325cc84988cf2366",
+    "archiveEntry": "data/minecraft/advancement/adventure/sleep_in_bed.json"
+  },
+  "minecraft:husbandry/feed_snifflet": {
+    "path": "criteria/husbandry/feed_snifflet.json",
+    "sha256": "20b3dc2166c6f14c2d89e1ca661ff718f7ac1d3d2644492a88b555f665ef8012",
+    "archiveEntry": "data/minecraft/advancement/husbandry/feed_snifflet.json"
+  },
+  "minecraft:husbandry/froglights": {
+    "path": "criteria/husbandry/froglights.json",
+    "sha256": "0e54b68b25d1d7959bb1e0cd1052ba46a26aedb3bbb4295165e5e6e2763bba6d",
+    "archiveEntry": "data/minecraft/advancement/husbandry/froglights.json"
+  },
+  "minecraft:husbandry/leash_all_frog_variants": {
+    "path": "criteria/husbandry/leash_all_frog_variants.json",
+    "sha256": "d5a0c0c688f07e8c6eb00840106c1875026d52c5fb660d5fea0584f4ac6a6aad",
+    "archiveEntry": "data/minecraft/advancement/husbandry/leash_all_frog_variants.json"
+  },
+  "minecraft:husbandry/obtain_netherite_hoe": {
+    "path": "criteria/husbandry/obtain_netherite_hoe.json",
+    "sha256": "8162db688ab0744e6c5f672888ea48b7362401543ca224165d43a7fcaa6da176",
+    "archiveEntry": "data/minecraft/advancement/husbandry/obtain_netherite_hoe.json"
+  },
+  "minecraft:husbandry/allay_deliver_cake_to_note_block": {
+    "path": "criteria/husbandry/allay_deliver_cake_to_note_block.json",
+    "sha256": "d69f3f8e55c13d70e68e9df3a000c8e9138c2a845abb0bbcb2c569a856d77fc0",
+    "archiveEntry": "data/minecraft/advancement/husbandry/allay_deliver_cake_to_note_block.json"
+  },
+  "minecraft:husbandry/allay_deliver_item_to_player": {
+    "path": "criteria/husbandry/allay_deliver_item_to_player.json",
+    "sha256": "d3580e942821c71eaf3b0e3eaba70fc47d547ad41eb356a17b6036bc860fc023",
+    "archiveEntry": "data/minecraft/advancement/husbandry/allay_deliver_item_to_player.json"
+  },
+  "minecraft:husbandry/axolotl_in_a_bucket": {
+    "path": "criteria/husbandry/axolotl_in_a_bucket.json",
+    "sha256": "de8b0a128b44941f6d8dcfc57420ea2922d2d0a3f6e254d5cec39905e708d45a",
+    "archiveEntry": "data/minecraft/advancement/husbandry/axolotl_in_a_bucket.json"
+  },
+  "minecraft:husbandry/kill_axolotl_target": {
+    "path": "criteria/husbandry/kill_axolotl_target.json",
+    "sha256": "a997d5acb3e07035ee07b2a6179e56ba56f4f4c671281b59f19371d3e5730f0a",
+    "archiveEntry": "data/minecraft/advancement/husbandry/kill_axolotl_target.json"
+  },
+  "minecraft:husbandry/make_a_sign_glow": {
+    "path": "criteria/husbandry/make_a_sign_glow.json",
+    "sha256": "9b218c2adc872b99e8b52f9c2e4b41ca82d1a092d241fd4d9e308ab636f241ea",
+    "archiveEntry": "data/minecraft/advancement/husbandry/make_a_sign_glow.json"
+  },
+  "minecraft:husbandry/obtain_sniffer_egg": {
+    "path": "criteria/husbandry/obtain_sniffer_egg.json",
+    "sha256": "5453df70a67e5a6b6911c0e8160e95f615925e45d5716bf28affbaa4111d33a2",
+    "archiveEntry": "data/minecraft/advancement/husbandry/obtain_sniffer_egg.json"
+  },
+  "minecraft:husbandry/plant_any_sniffer_seed": {
+    "path": "criteria/husbandry/plant_any_sniffer_seed.json",
+    "sha256": "868f0a33994a99faa4a81b9a5675f192afbc0ac99c3d2f361d45a6c0b653c434",
+    "archiveEntry": "data/minecraft/advancement/husbandry/plant_any_sniffer_seed.json"
+  },
+  "minecraft:husbandry/remove_wolf_armor": {
+    "path": "criteria/husbandry/remove_wolf_armor.json",
+    "sha256": "878c21ff81094d3b7215f878c034d3bc5367cc0c1dc27662e00ac3a9fdcb2bc4",
+    "archiveEntry": "data/minecraft/advancement/husbandry/remove_wolf_armor.json"
+  },
+  "minecraft:husbandry/repair_wolf_armor": {
+    "path": "criteria/husbandry/repair_wolf_armor.json",
+    "sha256": "d24345abdeebedd734addf6655388475730b23cda32232b90e1f9d7493077eb6",
+    "archiveEntry": "data/minecraft/advancement/husbandry/repair_wolf_armor.json"
+  },
+  "minecraft:husbandry/ride_a_boat_with_a_goat": {
+    "path": "criteria/husbandry/ride_a_boat_with_a_goat.json",
+    "sha256": "9112505d7466622e4982ff076b4a1318833c6d519b9db86301b7aa8860908286",
+    "archiveEntry": "data/minecraft/advancement/husbandry/ride_a_boat_with_a_goat.json"
+  },
+  "minecraft:husbandry/silk_touch_nest": {
+    "path": "criteria/husbandry/silk_touch_nest.json",
+    "sha256": "b5905e3ef1503b80a19ad00452e396793b0055184b03a47915b9cd0e17f4bede",
+    "archiveEntry": "data/minecraft/advancement/husbandry/silk_touch_nest.json"
+  },
+  "minecraft:husbandry/tadpole_in_a_bucket": {
+    "path": "criteria/husbandry/tadpole_in_a_bucket.json",
+    "sha256": "a0edf84212ccc4738893843fc90000582671bc0f567278f9d0a1ff42d48293ca",
+    "archiveEntry": "data/minecraft/advancement/husbandry/tadpole_in_a_bucket.json"
+  },
+  "minecraft:husbandry/fishy_business": {
+    "path": "criteria/husbandry/fishy_business.json",
+    "sha256": "6c6746ae27ecf79f82e71d5d188b63f511c17842cbab6e1ce4b0a84fbbd276d4",
+    "archiveEntry": "data/minecraft/advancement/husbandry/fishy_business.json"
+  },
+  "minecraft:husbandry/place_dried_ghast_in_water": {
+    "path": "criteria/husbandry/place_dried_ghast_in_water.json",
+    "sha256": "b7a207940871372b3f49a567597baa1e1196aafc3272871cf8d1c62e77428630",
+    "archiveEntry": "data/minecraft/advancement/husbandry/place_dried_ghast_in_water.json"
+  },
+  "minecraft:husbandry/safely_harvest_honey": {
+    "path": "criteria/husbandry/safely_harvest_honey.json",
+    "sha256": "2c1cf869e95ee02e88afbd02b4651c6812906028556a3c6cdd6a8c37553b3a2b",
+    "archiveEntry": "data/minecraft/advancement/husbandry/safely_harvest_honey.json"
+  },
+  "minecraft:husbandry/tactical_fishing": {
+    "path": "criteria/husbandry/tactical_fishing.json",
+    "sha256": "fecc054c047cc3696d6a37985ec0b56c11ca8367f878bbe059e7b42c8d110dd9",
+    "archiveEntry": "data/minecraft/advancement/husbandry/tactical_fishing.json"
+  },
+  "minecraft:husbandry/tame_an_animal": {
+    "path": "criteria/husbandry/tame_an_animal.json",
+    "sha256": "94139bfb3872fc1570a59db5b056d1dd846a12ba4d4d420ba46e96138cdbc23b",
+    "archiveEntry": "data/minecraft/advancement/husbandry/tame_an_animal.json"
+  },
+  "minecraft:husbandry/wax_on": {
+    "path": "criteria/husbandry/wax_on.json",
+    "sha256": "7f219b3ee86367ddb210b80f02e7c371cda9fc14c8e7c3cd54bb468c8c7ca73f",
+    "archiveEntry": "data/minecraft/advancement/husbandry/wax_on.json"
+  },
+  "minecraft:husbandry/breed_an_animal": {
+    "path": "criteria/husbandry/breed_an_animal.json",
+    "sha256": "a40b5013d8d51e6d6adec789b359ef6defd18a153db70258bfb98ad8db7ff96f",
+    "archiveEntry": "data/minecraft/advancement/husbandry/breed_an_animal.json"
+  },
+  "minecraft:husbandry/plant_seed": {
+    "path": "criteria/husbandry/plant_seed.json",
+    "sha256": "7c30f50273226027201498d0c2b98ed8696e6c136f378e923544fb4d20de301a",
+    "archiveEntry": "data/minecraft/advancement/husbandry/plant_seed.json"
+  },
+  "minecraft:husbandry/wax_off": {
+    "path": "criteria/husbandry/wax_off.json",
+    "sha256": "71bbdc4c52c5fc64d51927e583fd260a66b52ad7256738a1524a8678d83fb3fa",
+    "archiveEntry": "data/minecraft/advancement/husbandry/wax_off.json"
+  }
+}

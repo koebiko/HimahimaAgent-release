@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "description": "Public-safe, deterministic fixture inputs accepted by the baseline runner.",
+  "files": [
+    {
+      "path": "data/advisor-dry-run/synthetic-core.json",
+      "sha256": "e4b78b955ba6a96255c777e07bc54dc18dc553a2b19c2cb510cc6d93c956fa68",
+      "sanitized": true
+    }
+  ]
+}

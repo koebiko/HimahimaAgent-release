@@ -1,0 +1,9 @@
+{
+  "name": "minecraft-achievement-benchmark",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --v8-pool-size=1 --test --test-isolation=none --test-concurrency=1 test/*.test.js",
+    "bench": "node --v8-pool-size=1 cli.js"
+  }
+}

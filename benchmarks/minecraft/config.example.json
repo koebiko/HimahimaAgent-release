@@ -1,0 +1,86 @@
+{
+  "templateDirectory": "<absolute path to a stopped 1.21.11 server directory>",
+  "java": "<absolute path to a Java 21 executable>",
+  "serverJar": "<absolute path to the bundled 1.21.11 server jar>",
+  "maxModelCalls": 9007199254740991,
+  "maxTokens": 4096,
+  "actionInterface": "mixed",
+  "taskEngineGoals": {
+    "08_diamond": {
+      "id": "obtain-diamond",
+      "output": {
+        "item": "diamond",
+        "count": 1
+      },
+      "requirements": {}
+    },
+    "07_iron_pickaxe": {
+      "id": "obtain-iron-pickaxe",
+      "output": {
+        "item": "iron_pickaxe",
+        "count": 1
+      },
+      "requirements": {
+        "craftedThisRun": true
+      }
+    },
+    "13_workshop": {
+      "id": "workshop-boots",
+      "output": {
+        "item": "iron_boots",
+        "count": 1
+      },
+      "requirements": {
+        "craftedThisRun": true,
+        "smeltedThisRun": {
+          "item": "iron_ingot",
+          "count": 4,
+          "furnaceType": "blast_furnace"
+        }
+      }
+    }
+  },
+  "taskEngineLimits": {
+    "maxDependencyDepth": 16,
+    "maxLocalAttemptsPerProblem": 2,
+    "maxReplansPerProblem": 9007199254740991,
+    "maxReplansPerTask": 9007199254740991,
+    "modelRequestTimeoutMs": 30000
+  },
+  "modelBilling": "provider",
+  "m7": {},
+  "taskTemplates": {
+    "10_blaze_rods": {
+      "templateDirectory": "benchmarks/minecraft/templates/nether-fortress-1.21.11-20261114h/server",
+      "templateManifestFiles": {
+        "nether_fortress": "benchmarks/minecraft/templates/nether-fortress-1.21.11-20261114h/manifest.json"
+      }
+    }
+  },
+  "scriptActions": {
+    "13_workshop": [
+      {
+        "skill": "smelt",
+        "params": {
+          "input": "iron_ore",
+          "output": "iron_ingot",
+          "count": 4,
+          "fuel": "coal",
+          "furnace": {
+            "x": 17,
+            "y": 100,
+            "z": 10
+          },
+          "waitTimeoutMs": 60000
+        }
+      },
+      {
+        "skill": "craft",
+        "params": {
+          "item": "iron_boots",
+          "count": 1
+        }
+      }
+    ]
+  }
+}

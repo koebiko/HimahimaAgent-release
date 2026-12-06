@@ -1,0 +1,81 @@
+{
+  "source": {
+    "repository": "https://github.com/zju-vipa/Odyssey",
+    "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2023 MineDojo Team",
+    "localReadOnlyCopy": "reference/odyssey/MC-Comprehensive-Skill-Library",
+    "tables": [
+      "json/func.json",
+      "json/pre_item.json",
+      "json/pre_tool.json",
+      "json/pre_smelt.json",
+      "json/pre_collect.json",
+      "json/map_name.json"
+    ]
+  },
+  "contract": {
+    "document": "docs/project/odyssey-skill-library-integration-2026-11-19.md",
+    "revision": "sha256:37ba522575bec438146112bcfa7fbb22e26bd7df7ea2d10c8cb886b1714dda32"
+  },
+  "recipeTruth": {
+    "provider": "minecraft-data",
+    "gameVersion": "1.21.11",
+    "loader": "cairn-fork/src/competition/task-engine/recipe-data.js"
+  },
+  "validator": {
+    "script": "cairn-fork/scripts/validate-odyssey-import.js",
+    "selfTest": "node cairn-fork/scripts/validate-odyssey-import.js --self-test",
+    "selfTestResult": "15/15 assertions passed (2026-11-19)",
+    "report": "cairn-fork/src/competition/task-engine/odyssey-import/validation-report.json",
+    "finalRun": {
+      "subjects": 78,
+      "passed": 78,
+      "failed": 0,
+      "discrepancies": 6,
+      "needsReview": 31,
+      "date": "2026-11-19"
+    }
+  },
+  "batches": [
+    {
+      "id": "batch-1-minerals",
+      "file": "batch-1-minerals.json",
+      "scope": "矿物与工具/盔甲链（diamond/emerald/redstone/lapis_lazuli/raw_gold/gold_ingot/raw_copper/copper_ingot/coal 交叉核对 + stone/iron/golden/diamond 工具盔甲全族 + stick/crafting_table/furnace 交叉核对）",
+      "status": "reviewed",
+      "entryCount": 44,
+      "reviewCommit": "7a15927"
+    },
+    {
+      "id": "batch-2-stone-smelt",
+      "file": "batch-2-stone-smelt.json",
+      "scope": "石头/建筑方块族 + 冶炼扩展（cooked_* kill 依赖 declared、charcoal/iron_ingot 交叉核对；gold_ingot/copper_ingot 归 batch-1；flint 已迁移至 batch-4-collect-mine）",
+      "status": "reviewed",
+      "entryCount": 26,
+      "reviewCommit": "b27321f",
+      "migrationNote": "flint 自本批迁移至 batch-4-collect-mine（collect_mine 能力在 A 块实现，条目转为已实现能力、不再声明依赖）；条目数 27 → 26。"
+    },
+    {
+      "id": "batch-3-routes",
+      "file": "batch-3-routes.json",
+      "scope": "钻石资源链（minecraft:story/mine_diamond）与钻石装备链（minecraft:story/shiny_gear）declared routes/stages",
+      "status": "reviewed",
+      "entryCount": 4,
+      "reviewCommit": "c2d721c"
+    },
+    {
+      "id": "batch-4-collect-mine",
+      "file": "batch-4-collect-mine.json",
+      "scope": "collect_mine 概率掉落（flint←gravel 10%、wheat_seeds←short_grass ~12.5%；flint 自 batch-2 迁移入；collect_mine 能力已实现，条目不再声明依赖）",
+      "status": "implemented",
+      "entryCount": 2
+    }
+  ],
+  "policy": [
+    "批量转换阶段不改任何生产代码（catalog.js/controller.js/registry 等）。",
+    "不移植任何 bot.* JS 执行器；组合技能以声明式目录数据交给 M6 运行时展开。",
+    "kill/collect_mine 族只登记 declared 依赖（resource:kill_collect / resource:collect_mine），不写 handler。",
+    "木材政策：crimson/warped/bamboo 排除；cherry/pale_oak 属 1.21.11 应包含。",
+    "每批审核通过后单独 commit：odyssey-import: batch-N <范围> (declared)。"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "name": "survival-competition-local-20m-decider4b",
+  "defaults": {
+    "task": "survival_mainline",
+    "agent": "task-engine",
+    "profile": "competition-local",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "jevModel": "decider-4b",
+    "externalApi": {
+
+      "requireGamemode": "survival"
+    },
+    "maxAttempts": 1200,
+    "timeoutMs": 1200000
+  },
+  "execution": { "concurrency": 1, "onFailure": "stop" },
+  "experiments": [
+    { "id": "survival-mainline-local-20m" }
+  ]
+}

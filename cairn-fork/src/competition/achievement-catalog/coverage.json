@@ -1,0 +1,27 @@
+{
+  "contentStatus": "declared",
+  "counts": {
+    "ruleEntries": 0,
+    "achievements": 99,
+    "directScored": 0,
+    "conditionalScored": 0,
+    "nonScoring": 0,
+    "nominalScore": 0,
+    "criteriaFiles": 99,
+    "criteria": 194,
+    "requirementMembers": 194,
+    "declaredRoutes": 3,
+    "declaredStages": 5,
+    "verifiedAchievements": 0
+  },
+  "statuses": {
+    "catalog": "declared",
+    "rulesMetadata": "declared",
+    "rawVanillaCriteria": "declared",
+    "resourceRoute": "declared",
+    "methods": "declared",
+    "execution": "declared",
+    "liveVerification": "declared"
+  },
+  "verifiedAchievementIds": []
+}

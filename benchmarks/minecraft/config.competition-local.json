@@ -1,0 +1,17 @@
+{
+  "maxModelCalls": 9007199254740991,
+  "maxTokens": 4096,
+  "taskEngineVersion": "v2",
+  "taskEngineRunBudget": {
+    "maxAttempts": 4000
+  },
+  "taskEngineLimits": {
+    "maxDependencyDepth": 16,
+    "maxLocalAttemptsPerProblem": 2,
+    "maxReplansPerProblem": 9007199254740991,
+    "maxReplansPerTask": 9007199254740991,
+    "modelRequestTimeoutMs": 30000
+  },
+  "modelBilling": "local",
+  "chatNarration": false
+}

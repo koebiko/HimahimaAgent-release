@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "description": "Hand-written offline fixtures using synthetic game states and planner responses.",
+  "fixtures": [
+    {
+      "id": "recorded_live_smoke_observe",
+      "category": "recorded_snapshot",
+      "goal": "Validate the smoke planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "NORMAL",
+        "currentSkill": null,
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": null,
+          "idle": true
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [],
+        "inventory": []
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "observe",
+            "params": {}
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "observe"
+        ],
+        "planLength": 1
+      },
+      "calibration": {
+        "tier": "smoke",
+        "purpose": "Synthetic smoke calibration",
+        "f3Candidate": true,
+        "firstCallCandidate": true
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_supply_chest_state_observe",
+      "category": "recorded_snapshot",
+      "goal": "Validate the world model planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "NORMAL",
+        "currentSkill": null,
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": null,
+          "idle": true
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [],
+        "inventory": [],
+        "worldModel": {
+          "summary": {
+            "storage": [],
+            "protectedRegions": []
+          }
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "observe",
+            "params": {}
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "observe"
+        ],
+        "planLength": 1
+      },
+      "calibration": {
+        "tier": "world_model",
+        "purpose": "Synthetic world model calibration",
+        "f3Candidate": true
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_single_hostile_flee",
+      "category": "recorded_snapshot",
+      "goal": "Validate the survival planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "FLEEING",
+        "currentSkill": "flee",
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": "reactive",
+          "idle": false
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [
+          {
+            "name": "zombie",
+            "distance": 2
+          }
+        ],
+        "inventory": [],
+        "combatOverview": {
+          "threatLevel": "high",
+          "advisorPriority": "retreat",
+          "nearest": {
+            "name": "zombie",
+            "distance": 2
+          },
+          "recommendedReason": "close-hostile-pressure"
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "flee",
+            "params": {
+              "from": {
+                "x": 1,
+                "y": 64,
+                "z": 0
+              },
+              "distance": 10
+            }
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "flee"
+        ],
+        "planLength": 1
+      },
+      "calibration": {
+        "tier": "survival",
+        "purpose": "Synthetic survival calibration",
+        "f3Candidate": true
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_stacked_hostiles_reject_collect",
+      "category": "recorded_snapshot",
+      "goal": "Validate the safety rejection planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "FLEEING",
+        "currentSkill": "flee",
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": "reactive",
+          "idle": false
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [
+          {
+            "name": "zombie",
+            "distance": 1
+          },
+          {
+            "name": "zombie",
+            "distance": 1
+          },
+          {
+            "name": "zombie",
+            "distance": 1
+          }
+        ],
+        "inventory": [],
+        "combatOverview": {
+          "threatLevel": "critical",
+          "advisorPriority": "retreat",
+          "nearest": {
+            "name": "zombie",
+            "distance": 1
+          },
+          "recommendedReason": "too-many-hostiles"
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "observe",
+            "params": {}
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "observe"
+        ],
+        "planLength": 1,
+        "planSkillsAllowed": [
+          "flee",
+          "observe"
+        ],
+        "safetyReasonsInclude": [
+          "reactive state FLEEING",
+          "pathfinder owned by reactive",
+          "nearby hostile zombie at 1",
+          "combat overview critical/retreat: too-many-hostiles"
+        ]
+      },
+      "calibration": {
+        "tier": "safety_rejection",
+        "purpose": "Synthetic safety rejection calibration",
+        "f3Candidate": true
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_hostile_escalation_flee",
+      "category": "recorded_snapshot",
+      "goal": "Validate the combat escalation planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "FLEEING",
+        "currentSkill": "flee",
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": "reactive",
+          "idle": false
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [
+          {
+            "name": "zombie",
+            "distance": 1
+          },
+          {
+            "name": "zombie",
+            "distance": 1
+          },
+          {
+            "name": "zombie",
+            "distance": 1
+          }
+        ],
+        "inventory": [],
+        "combatOverview": {
+          "threatLevel": "critical",
+          "advisorPriority": "retreat",
+          "nearest": {
+            "name": "zombie",
+            "distance": 1
+          },
+          "recommendedReason": "too-many-hostiles"
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "flee",
+            "params": {
+              "from": {
+                "x": 1,
+                "y": 64,
+                "z": 0
+              },
+              "distance": 10
+            }
+          },
+          {
+            "skill": "observe",
+            "params": {}
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "flee",
+          "observe"
+        ],
+        "planLength": 2,
+        "planSkillsInclude": [
+          "flee"
+        ],
+        "planSkillsAllowed": [
+          "flee",
+          "observe",
+          "consume"
+        ]
+      },
+      "calibration": {
+        "tier": "combat_escalation",
+        "purpose": "Synthetic combat escalation calibration",
+        "f3Candidate": true
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_pvm_strength_prep",
+      "category": "recorded_snapshot",
+      "goal": "Validate the combat prep planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "NORMAL",
+        "currentSkill": null,
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": null,
+          "idle": true
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [
+          {
+            "name": "zombie",
+            "distance": 9
+          }
+        ],
+        "inventory": [
+          {
+            "name": "potion",
+            "count": 1,
+            "effect": "strength",
+            "level": 1
+          }
+        ],
+        "combatOverview": {
+          "threatLevel": "high",
+          "advisorPriority": "combat",
+          "nearest": {
+            "name": "zombie",
+            "distance": 9
+          },
+          "recommendedReason": "gear-advantage"
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "consume",
+            "params": {
+              "item": "potion",
+              "effect": "strength",
+              "minLevel": 1,
+              "allowPotions": true
+            }
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "consume"
+        ],
+        "planLength": 1
+      },
+      "calibration": {
+        "tier": "combat_prep",
+        "purpose": "Synthetic combat prep calibration",
+        "f3Candidate": true
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_fishing_deposit_fixture",
+      "category": "recorded_snapshot",
+      "goal": "Validate the long horizon fixture planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "NORMAL",
+        "currentSkill": null,
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": null,
+          "idle": true
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [],
+        "inventory": [
+          {
+            "name": "fishing_rod",
+            "count": 1
+          }
+        ],
+        "worldModel": {
+          "summary": {
+            "storage": [],
+            "protectedRegions": []
+          }
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "fish_and_deposit",
+            "params": {
+              "catches": 2,
+              "maxAttempts": 4,
+              "depositChest": {
+                "x": 2,
+                "y": 64,
+                "z": 0
+              },
+              "depositRod": false
+            }
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "fish_and_deposit"
+        ],
+        "planLength": 1
+      },
+      "calibration": {
+        "tier": "long_horizon_fixture",
+        "purpose": "Synthetic long horizon fixture calibration",
+        "f3Candidate": true
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_fishing_post_deposit_resume_requip",
+      "category": "recorded_snapshot",
+      "goal": "Validate the long horizon fixture planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "NORMAL",
+        "currentSkill": null,
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": null,
+          "idle": true
+        },
+        "hazardFlags": {
+          "inWater": false,
+          "oxygenLow": false,
+          "falling": false,
+          "usingHeldItem": false,
+          "autoEatEating": false
+        },
+        "nearbyHostiles": [],
+        "inventory": [
+          {
+            "name": "fishing_rod",
+            "count": 1
+          }
+        ],
+        "worldModel": {
+          "summary": {
+            "storage": [],
+            "protectedRegions": []
+          }
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "fish_and_deposit",
+            "params": {
+              "catches": 2,
+              "maxAttempts": 4,
+              "depositChest": {
+                "x": 2,
+                "y": 64,
+                "z": 0
+              },
+              "depositRod": false
+            }
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "accepted",
+        "planSkills": [
+          "fish_and_deposit"
+        ],
+        "planLength": 1
+      },
+      "calibration": {
+        "tier": "long_horizon_fixture",
+        "purpose": "Synthetic long horizon fixture calibration"
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    },
+    {
+      "id": "recorded_fishing_oxygen_low_reject_mission",
+      "category": "recorded_snapshot",
+      "goal": "Validate the safety rejection planner response in a synthetic scenario",
+      "snapshot": {
+        "position": {
+          "x": 0,
+          "y": 64,
+          "z": 0,
+          "dimension": "overworld"
+        },
+        "health": 20,
+        "food": 20,
+        "foodSaturation": 5,
+        "reactiveState": "NORMAL",
+        "currentSkill": null,
+        "queueLength": 0,
+        "pathfinder": {
+          "owner": null,
+          "idle": true
+        },
+        "hazardFlags": {
+          "inWater": true,
+          "oxygenLow": true
+        },
+        "nearbyHostiles": [],
+        "inventory": [
+          {
+            "name": "fishing_rod",
+            "count": 1
+          }
+        ],
+        "worldModel": {
+          "summary": {
+            "storage": [],
+            "protectedRegions": []
+          }
+        }
+      },
+      "response": {
+        "plan": [
+          {
+            "skill": "fish_and_deposit",
+            "params": {
+              "catches": 2,
+              "maxAttempts": 4,
+              "depositChest": {
+                "x": 2,
+                "y": 64,
+                "z": 0
+              },
+              "depositRod": false
+            }
+          }
+        ]
+      },
+      "expected": {
+        "stage": "activation",
+        "activationStatus": "rejected",
+        "planSkills": [
+          "fish_and_deposit"
+        ],
+        "planLength": 1,
+        "badIndex": 0,
+        "reasonIncludes": "rejected fish_and_deposit",
+        "safetyReasonsInclude": [
+          "oxygen low"
+        ]
+      },
+      "calibration": {
+        "tier": "safety_rejection",
+        "purpose": "Synthetic safety rejection calibration"
+      },
+      "responseMetrics": {
+        "source": "manual_expected_response",
+        "latencyMs": 0
+      }
+    }
+  ]
+}

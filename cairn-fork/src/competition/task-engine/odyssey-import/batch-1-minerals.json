@@ -1,0 +1,1490 @@
+{
+  "batch": "batch-1-minerals",
+  "entries": [
+    {
+      "item": "diamond",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "diamond"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "diamond_ore",
+          "requiredTool": "iron_pickaxe"
+        },
+        {
+          "block": "deepslate_diamond_ore",
+          "requiredTool": "iron_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "diamond_ore",
+        "deepslate_diamond_ore"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "emerald",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "emerald"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "emerald_ore",
+          "requiredTool": "iron_pickaxe"
+        },
+        {
+          "block": "deepslate_emerald_ore",
+          "requiredTool": "iron_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "emerald_ore",
+        "deepslate_emerald_ore"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "redstone",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "redstone"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "redstone_ore",
+          "requiredTool": "iron_pickaxe"
+        },
+        {
+          "block": "deepslate_redstone_ore",
+          "requiredTool": "iron_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "redstone_ore",
+        "deepslate_redstone_ore"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "lapis_lazuli",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "lapis_lazuli"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "lapis_ore",
+          "requiredTool": "stone_pickaxe"
+        },
+        {
+          "block": "deepslate_lapis_ore",
+          "requiredTool": "stone_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": [
+          {
+            "code": "odyssey_block_missing_in_1_21_11",
+            "detail": "map_name.json expands \"lapis_lazuli\" to [\"lapis_lazuli_ore\",\"deepslate_lapis_lazuli_ore\"]; not blocks in 1.21.11: [\"lapis_lazuli_ore\",\"deepslate_lapis_lazuli_ore\"].",
+            "suggestion": "以 1.21.11 方块命名为准（旧名 lapis_lazuli_ore/deepslate_lapis_lazuli_ore 已改名为 lapis_ore/deepslate_lapis_ore）；Odyssey 旧名仅作溯源记录，保留原键，不静默替换。"
+          }
+        ]
+      },
+      "classExpansion": [
+        "lapis_ore",
+        "deepslate_lapis_ore"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "raw_gold",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "raw_gold"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "gold_ore",
+          "requiredTool": "iron_pickaxe"
+        },
+        {
+          "block": "deepslate_gold_ore",
+          "requiredTool": "iron_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "gold_ore",
+        "deepslate_gold_ore"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "raw_copper",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "raw_copper"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "copper_ore",
+          "requiredTool": "stone_pickaxe"
+        },
+        {
+          "block": "deepslate_copper_ore",
+          "requiredTool": "stone_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "copper_ore",
+        "deepslate_copper_ore"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "coal",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "coal"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "coal_ore",
+          "requiredTool": "wooden_pickaxe"
+        },
+        {
+          "block": "deepslate_coal_ore",
+          "requiredTool": "wooden_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "coal_ore",
+        "deepslate_coal_ore"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Existing catalog item; crosscheck only."
+    },
+    {
+      "item": "gold_ingot",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "gold_ingot"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "raw_gold",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "gold_ore",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "raw_gold",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace",
+          "blast_furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": [
+          {
+            "code": "smelt_inputs_extended_beyond_odyssey",
+            "detail": "inputSources adds [\"gold_ore\"] beyond Odyssey pre_smelt input \"raw_gold\" (expanded [\"raw_gold\"]).",
+            "suggestion": "1.21.11 真值允许补充矿石变体作为冶炼输入；保留本条记录作为扩展依据，Odyssey 原值仅作参考。"
+          }
+        ]
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "copper_ingot",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "copper_ingot"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "raw_copper",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "copper_ore",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "raw_copper",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace",
+          "blast_furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": [
+          {
+            "code": "smelt_inputs_extended_beyond_odyssey",
+            "detail": "inputSources adds [\"copper_ore\"] beyond Odyssey pre_smelt input \"raw_copper\" (expanded [\"raw_copper\"]).",
+            "suggestion": "1.21.11 真值允许补充矿石变体作为冶炼输入；保留本条记录作为扩展依据，Odyssey 原值仅作参考。"
+          }
+        ]
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "stone_sword",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "stone_sword"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 cobblestone",
+            "1 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "stone_axe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "stone_axe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 cobblestone",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "stone_shovel",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "stone_shovel"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "1 cobblestone",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "stone_hoe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "stone_hoe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 cobblestone",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "stone_pickaxe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "stone_pickaxe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 cobblestone",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_sword",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_sword"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 iron_ingot",
+            "1 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_axe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_axe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 iron_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_shovel",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_shovel"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "1 iron_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_hoe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_hoe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 iron_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_pickaxe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_pickaxe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 iron_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_helmet",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_helmet"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "5 iron_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_chestplate",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_chestplate"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "8 iron_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_leggings",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_leggings"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "7 iron_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "iron_boots",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "iron_boots"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "4 iron_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_sword",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_sword"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 gold_ingot",
+            "1 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_axe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_axe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 gold_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_shovel",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_shovel"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "1 gold_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_hoe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_hoe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 gold_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_pickaxe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_pickaxe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 gold_ingot",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_helmet",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_helmet"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "5 gold_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_chestplate",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_chestplate"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "8 gold_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_leggings",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_leggings"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "7 gold_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "golden_boots",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "golden_boots"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "4 gold_ingot"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_sword",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_sword"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 diamond",
+            "1 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_axe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_axe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 diamond",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_shovel",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_shovel"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "1 diamond",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_hoe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_hoe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 diamond",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_pickaxe",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_pickaxe"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "3 diamond",
+            "2 stick"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_helmet",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_helmet"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "5 diamond"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_chestplate",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_chestplate"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "8 diamond"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_leggings",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_leggings"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "7 diamond"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diamond_boots",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "diamond_boots"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "4 diamond"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "stick",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "stick"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "2 plank"
+          ],
+          4,
+          false
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Existing catalog item; crosscheck only."
+    },
+    {
+      "item": "crafting_table",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "crafting_table"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "4 plank"
+          ],
+          1,
+          false
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Existing catalog item; crosscheck only."
+    },
+    {
+      "item": "furnace",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "furnace"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "8 cobblestone"
+          ],
+          1,
+          true
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Existing catalog item; crosscheck only."
+    }
+  ]
+}

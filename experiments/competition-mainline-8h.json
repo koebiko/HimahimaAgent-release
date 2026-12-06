@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "name": "competition-mainline-8h",
+  "defaults": {
+    "task": "survival_mainline",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "jevModel": "decider-4b",
+    "externalApi": {
+      "url": "http://127.0.0.1:18999/api/v1",
+      "requireGamemode": "survival",
+      "readyTimeoutMs": 900000
+    },
+    "maxAttempts": 30000,
+    "checkpointIntervalMs": 60000,
+    "timeoutMs": 28800000
+  },
+  "execution": {
+    "concurrency": 1,
+    "onFailure": "stop"
+  },
+  "experiments": [
+    {
+      "id": "competition-mainline-8h"
+    }
+  ]
+}

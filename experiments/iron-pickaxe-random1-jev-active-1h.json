@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": "iron-pickaxe-random1-jev-active-1h",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "timeoutMs": 3600000
+  },
+  "execution": { "concurrency": 1, "onFailure": "continue", "observerMode": true },
+  "experiments": [
+    { "id": "random-1", "seed": "-3607455393703557456" }
+  ]
+}

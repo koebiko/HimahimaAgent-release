@@ -1,0 +1,28 @@
+node_modules/
+reports/competition-smoke/
+reports/competition-skills/
+reports/basic-actions/
+reports/competition-runs/
+.claude/
+.env
+keys.json
+config.json
+data/advisor-first-call-responses
+data/advisor-f3-responses
+data/advisor-captures/
+*.log
+logs/
+.DS_Store
+.vscode/
+.idea/
+dist/
+build/
+coverage/
+vendor/decompiled/
+
+# Operator-local artifacts (active goal directives, scratch reports, temp files)
+tmp-*
+tmp/
+
+# Operator scratch directory (private notes, drafts, checklists).
+notes/

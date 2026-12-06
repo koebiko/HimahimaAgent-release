@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "kind": "model-latency",
+  "name": "six-model-latency",
+  "modelRoot": "~/mc-models",
+  "source": "cairn-fork/test/fixtures/task-engine/model-context-replay.json",
+  "inputTokens": [512, 1024],
+  "outputTokens": [32, 128],
+  "warmups": 1,
+  "repeats": 1,
+  "timeoutSeconds": 1800,
+  "models": [
+    { "id": "Qwen3-1.7B", "directory": "Qwen3-1.7B", "type": "causal" },
+    { "id": "Qwen3.5-2B", "directory": "Qwen3.5-2B", "type": "causal" },
+    { "id": "Qwen3.5-4B", "directory": "Qwen3.5-4B", "type": "causal" },
+    { "id": "LFM2.5-1.2B", "directory": "LFM2.5-1.2B", "type": "causal" },
+    { "id": "Laya-421M", "directory": "Laya-Typed-Decisions", "type": "laya" },
+    { "id": "TinyJev-AnkitAI-0.6B", "directory": "TinyJev-AnkitAI-0.6B", "type": "tinyjev" }
+  ]
+}

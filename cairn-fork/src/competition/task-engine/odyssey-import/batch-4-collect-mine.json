@@ -1,0 +1,61 @@
+{
+  "batch": "batch-4-collect-mine",
+  "entries": [
+    {
+      "item": "flint",
+      "family": "collect_mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_collect.json"
+        ],
+        "keys": [
+          "flint"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Probabilistic drop from gravel at 10% (1/10) in 1.21.11 (pre_collect.json: flint←gravel). collect_mine capability is implemented in this block; no declared capability dependency."
+    },
+    {
+      "item": "wheat_seeds",
+      "family": "collect_mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_collect.json"
+        ],
+        "keys": [
+          "wheat_seeds"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": [
+          {
+            "code": "source_mapping_short_grass",
+            "detail": "Odyssey pre_collect.json names the source \"grass\"; in 1.21.11 the plant block that drops wheat_seeds is short_grass (mcData id 130) at 1/8 (~12.5%). grass_block drops dirt, not seeds. The adapter maps the source to short_grass; odysseyRef keeps the original Odyssey key/value for provenance.",
+            "suggestion": "Keep short_grass as the production source; do not revert to grass_block. The Odyssey \"grass\" label is a pre-1.21 name drift, recorded here rather than silently remapped."
+          }
+        ]
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Probabilistic drop from short_grass at ~12.5% (1/8) in 1.21.11 (pre_collect.json: wheat_seeds←\"grass\", resolved to short_grass). collect_mine capability is implemented in this block; no declared capability dependency."
+    }
+  ]
+}

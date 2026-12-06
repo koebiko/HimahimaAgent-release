@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "name": "iron-pickaxe-smoke",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "timeoutMs": 600000
+  },
+  "execution": { "concurrency": 1, "onFailure": "stop" },
+  "experiments": [
+    { "id": "seed-1001", "seed": "1001" }
+  ]
+}

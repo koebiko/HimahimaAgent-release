@@ -1,0 +1,1 @@
+execute in minecraft:the_nether as @e[type=minecraft:item,nbt={Item:{id:"minecraft:blaze_rod",components:{"minecraft:custom_data":{benchmark_blaze_drop:"blaze_rod",benchmark_run:"__RUN_ID__",benchmark_registered:"no"}}}},tag=!benchmark_blaze_registered] run function benchmark:blaze/register_drop

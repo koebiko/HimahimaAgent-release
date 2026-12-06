@@ -1,0 +1,7 @@
+{
+  "host": "bench@linux-worker",
+  "root": "/srv/minecraft-experiments",
+  "profiles": "/srv/minecraft-config/profiles.json",
+  "remote": "origin",
+  "envFile": "/srv/minecraft-secrets/cairn.env"
+}

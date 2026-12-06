@@ -1,0 +1,6 @@
+{
+  "profiles": {
+    "qwen3-14b": "/srv/minecraft-config/task-engine-qwen3-14b.json",
+    "mixed-qwen3-14b": "/srv/minecraft-config/mixed-qwen3-14b.json"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "templateDirectory": "<remote path to the stopped skill-fixture server template>",
+  "java": "/usr/bin/java",
+  "serverJar": "<remote path to the Minecraft server jar>",
+  "maxModelCalls": 9007199254740991,
+  "maxTokens": 4096,
+  "taskEngineVersion": "v2",
+  "taskEngineRunBudget": {
+    "maxAttempts": 48
+  },
+  "taskEngineLimits": {
+    "maxDependencyDepth": 16,
+    "maxLocalAttemptsPerProblem": 2,
+    "maxReplansPerProblem": 9007199254740991,
+    "maxReplansPerTask": 9007199254740991,
+    "modelRequestTimeoutMs": 30000
+  },
+  "modelBilling": "local",
+  "taskEngineScenarioVariant": "blocked_local_sources",
+  "taskEngineGoals": {
+    "08_diamond": {
+      "id": "obtain-diamond",
+      "output": { "item": "diamond", "count": 1 },
+      "requirements": {}
+    },
+    "07_iron_pickaxe": {
+      "id": "obtain-iron-pickaxe",
+      "output": {
+        "item": "iron_pickaxe",
+        "count": 1
+      },
+      "requirements": {
+        "craftedThisRun": true
+      }
+    },
+    "13_workshop": {
+      "id": "workshop-boots",
+      "output": {
+        "item": "iron_boots",
+        "count": 1
+      },
+      "requirements": {
+        "craftedThisRun": true,
+        "smeltedThisRun": {
+          "item": "iron_ingot",
+          "count": 4,
+          "furnaceType": "blast_furnace"
+        }
+      }
+    }
+  }
+}

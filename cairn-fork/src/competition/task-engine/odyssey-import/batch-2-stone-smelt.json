@@ -1,0 +1,1077 @@
+{
+  "batch": "batch-2-stone-smelt",
+  "entries": [
+    {
+      "item": "stone",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "stone"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "cobblestone",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "cobblestone",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "smooth_stone",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "smooth_stone"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "stone",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "stone",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "stone_bricks",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "stone_bricks"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "4 stone"
+          ],
+          4,
+          false
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "granite",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json"
+        ],
+        "keys": [
+          "granite"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "granite",
+          "requiredTool": "wooden_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "granite"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "diorite",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json"
+        ],
+        "keys": [
+          "diorite"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "diorite",
+          "requiredTool": "wooden_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "diorite"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "andesite",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json"
+        ],
+        "keys": [
+          "andesite"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "andesite",
+          "requiredTool": "wooden_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "andesite"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "sandstone",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json"
+        ],
+        "keys": [
+          "sandstone"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "sandstone",
+          "requiredTool": "wooden_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "sandstone"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "smooth_sandstone",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "smooth_sandstone"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "sandstone",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "sandstone",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "glass",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "glass"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "sand",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "sand",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "sand",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json"
+        ],
+        "keys": [
+          "sand"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "sand",
+          "requiredTool": null
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "sand"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "pre_tool.json gives shovel as a speed hint class; sand has no harvestTools requirement in 1.21.11, so requiredTool is null."
+    },
+    {
+      "item": "gravel",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json"
+        ],
+        "keys": [
+          "gravel"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "gravel",
+          "requiredTool": null
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "gravel"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "pre_tool.json gives shovel as a speed hint class; gravel has no harvestTools requirement in 1.21.11, so requiredTool is null."
+    },
+    {
+      "item": "dirt",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "dirt"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "dirt",
+          "requiredTool": null
+        },
+        {
+          "block": "grass_block",
+          "requiredTool": null
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "dirt",
+        "grass_block"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "map_name.json expands dirt to dirt and grass_block; neither block has a harvestTools requirement in 1.21.11, so requiredTool is null."
+    },
+    {
+      "item": "clay_ball",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_tool.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "clay_ball"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "clay",
+          "requiredTool": null
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [
+        "clay"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Deterministic drop from the clay block (map_name.json: clay_ball←clay); shovel is a speed hint only and clay has no harvestTools requirement in 1.21.11."
+    },
+    {
+      "item": "clay",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "clay"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "4 clay_ball"
+          ],
+          1,
+          false
+        ],
+        "matchesMinecraftData": true,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "brick",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "brick"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "clay_ball",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "clay_ball",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "terracotta",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "terracotta"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "clay",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "clay",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "deepslate",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "deepslate"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "cobbled_deepslate",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "cobbled_deepslate",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "cobbled_deepslate",
+      "family": "mine",
+      "odysseyRef": {
+        "tables": [
+          "map_name.json"
+        ],
+        "keys": [
+          "cobbled_deepslate"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [
+        {
+          "block": "deepslate",
+          "requiredTool": "wooden_pickaxe"
+        }
+      ],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": [
+          {
+            "code": "missing_in_func_json",
+            "detail": "Odyssey func.json has no entry for \"cobbled_deepslate\"; family \"mine\" derived from map_name.json block mapping [\"deepslate\"].",
+            "suggestion": "Keep the derived mine family; record the Odyssey coverage gap. Do not invent a func.json value."
+          },
+          {
+            "code": "differs_from_existing_catalog_sources",
+            "detail": "sources differ from production ACQUISITION_SOURCES[\"cobbled_deepslate\"]=[{\"block\":\"cobbled_deepslate\",\"requiredTool\":\"wooden_pickaxe\"}].",
+            "suggestion": "Crosscheck-only item: Odyssey map_name maps cobbled_deepslate to the deepslate block drop; keep the Odyssey-derived source and record the drift from the production catalog."
+          }
+        ]
+      },
+      "classExpansion": [
+        "deepslate"
+      ],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "func.json has no key for cobbled_deepslate; the mine family is derived from the map_name.json deepslate block-to-drop mapping."
+    },
+    {
+      "item": "deepslate_bricks",
+      "family": "craft",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_item.json"
+        ],
+        "keys": [
+          "deepslate_bricks"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": null,
+      "craftCrosscheck": {
+        "odysseyEntry": [
+          [
+            "4 polished_deepslate"
+          ],
+          1,
+          false
+        ],
+        "matchesMinecraftData": false,
+        "discrepancies": [
+          {
+            "code": "craft_recipe_mismatch",
+            "detail": "Odyssey pre_item {\"materials\":{\"polished_deepslate\":4},\"outputCount\":1,\"needsTable\":false} does not fully match minecraft-data 1.21.11 (closest recipe: inputs={\"polished_deepslate\":4}, outputCount=4, facility=inventory). materialsMatch=true.",
+            "suggestion": "minecraft-data 1.21.11 is the recipe truth; Odyssey value kept as reference only."
+          }
+        ]
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "cracked_stone_bricks",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "cracked_stone_bricks"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "stone_bricks",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "stone_bricks",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": ""
+    },
+    {
+      "item": "charcoal",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json",
+          "map_name.json"
+        ],
+        "keys": [
+          "charcoal",
+          "log"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "oak_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "spruce_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "birch_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "jungle_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "acacia_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "dark_oak_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "mangrove_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "cherry_log",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "pale_oak_log",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "oak_log",
+        "fuel": "oak_planks",
+        "fuels": [
+          "oak_planks",
+          "spruce_planks",
+          "birch_planks",
+          "jungle_planks",
+          "acacia_planks",
+          "dark_oak_planks",
+          "mangrove_planks",
+          "cherry_planks",
+          "pale_oak_planks"
+        ],
+        "itemsPerFuelEstimate": 1,
+        "furnaceTypes": [
+          "furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Existing catalog item; smelt rule matches production SMELTING_RULES.charcoal, crosscheck only."
+    },
+    {
+      "item": "iron_ingot",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json"
+        ],
+        "keys": [
+          "iron_ingot"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "raw_iron",
+            "unitsPerOutput": 1
+          },
+          {
+            "item": "iron_ore",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "raw_iron",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace",
+          "blast_furnace"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [],
+      "contentStatus": "declared",
+      "notes": "Existing catalog item; smelt rule matches production SMELTING_RULES.iron_ingot, crosscheck only."
+    },
+    {
+      "item": "cooked_beef",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json",
+          "pre_collect.json"
+        ],
+        "keys": [
+          "cooked_beef",
+          "beef"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "beef",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "beef",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace",
+          "smoker"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [
+        "resource:kill_collect"
+      ],
+      "contentStatus": "declared",
+      "notes": "Raw beef drops from cow (pre_collect.json: beef←cow), then smelted to cooked_beef. Declared kill_collect capability only; no mob-collect executor in this batch."
+    },
+    {
+      "item": "cooked_porkchop",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json",
+          "pre_collect.json"
+        ],
+        "keys": [
+          "cooked_porkchop",
+          "porkchop"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "porkchop",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "porkchop",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace",
+          "smoker"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [
+        "resource:kill_collect"
+      ],
+      "contentStatus": "declared",
+      "notes": "Raw porkchop drops from pig (pre_collect.json: porkchop←pig), then smelted to cooked_porkchop. Declared kill_collect capability only; no mob-collect executor in this batch."
+    },
+    {
+      "item": "cooked_chicken",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json",
+          "pre_collect.json"
+        ],
+        "keys": [
+          "cooked_chicken",
+          "chicken"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "chicken",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "chicken",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace",
+          "smoker"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [
+        "resource:kill_collect"
+      ],
+      "contentStatus": "declared",
+      "notes": "Raw chicken drops from chicken (pre_collect.json: chicken←chicken), then smelted to cooked_chicken. Declared kill_collect capability only; no mob-collect executor in this batch."
+    },
+    {
+      "item": "cooked_mutton",
+      "family": "smelt",
+      "odysseyRef": {
+        "tables": [
+          "func.json",
+          "pre_smelt.json",
+          "pre_collect.json"
+        ],
+        "keys": [
+          "cooked_mutton",
+          "mutton"
+        ],
+        "commit": "260303c8c0c5afd86d8b50edffb5ffac0de01d4f"
+      },
+      "sources": [],
+      "smelt": {
+        "inputSources": [
+          {
+            "item": "mutton",
+            "unitsPerOutput": 1
+          }
+        ],
+        "combineInputs": true,
+        "gatherMissingAs": "mutton",
+        "fuel": "coal",
+        "fuels": [
+          "coal",
+          "charcoal"
+        ],
+        "itemsPerFuelEstimate": 8,
+        "furnaceTypes": [
+          "furnace",
+          "smoker"
+        ]
+      },
+      "craftCrosscheck": {
+        "odysseyEntry": null,
+        "matchesMinecraftData": null,
+        "discrepancies": []
+      },
+      "classExpansion": [],
+      "dependsOnDeclaredCapabilities": [
+        "resource:kill_collect"
+      ],
+      "contentStatus": "declared",
+      "notes": "Raw mutton drops from sheep (pre_collect.json: mutton←sheep), then smelted to cooked_mutton. Declared kill_collect capability only; no mob-collect executor in this batch."
+    }
+  ]
+}

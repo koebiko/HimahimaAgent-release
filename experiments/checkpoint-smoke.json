@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": "checkpoint-smoke",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "timeoutMs": 420000
+  },
+  "execution": { "concurrency": 1, "onFailure": "continue" },
+  "experiments": [
+    { "id": "ckpt-seed-1001", "seed": "1001" }
+  ]
+}

@@ -1,0 +1,383 @@
+[
+  {
+    "id": "15_three_skeletons",
+    "goal": "在夜间雷雨场景中由玩家实际击杀三只指定骷髅，合理使用装备、盾与食物，验收时存活。",
+    "budgetMs": 300000,
+    "scenario": "combat",
+    "status": "implemented",
+    "qualification": "not_model_verified",
+    "targets": [],
+    "inventory": {},
+    "capabilities": ["combat"],
+    "notes": "MCU Hard inspired variant with shield, food and cover; three separate server kill signals."
+  },
+  {
+    "id": "01_skeleton",
+    "goal": "夜间击杀指定骷髅，非环境致死，验收时存活。",
+    "budgetMs": 300000,
+    "scenario": "combat",
+    "fixture": "skeleton",
+    "status": "model_verified",
+    "targets": [
+      "bone"
+    ],
+    "requires": [
+      {
+        "kind": "target_killed",
+        "target": "benchmark_target",
+        "count": 1
+      }
+    ],
+    "inventory": {},
+    "capabilities": [
+      "combat"
+    ],
+    "notes": "Verified once with the api-model harness; does not qualify Cairn or other models.",
+    "qualification": "model_verified",
+    "verifiedAgents": [
+      "api-model"
+    ],
+    "evidenceReport": "reports/51b211e1-9994-4aa7-bb42-d6007292a933/9d9ad77c-be2f-43c1-a0cd-fd841298f38a.json"
+  },
+  {
+    "id": "02_bed_and_beef",
+    "goal": "自行取得木材与羊毛，制作任意颜色床，并加工牛肉至持有8块牛排。",
+    "budgetMs": 1200000,
+    "scenario": "progression",
+    "status": "model_verified",
+    "targets": [
+      "cooked_beef"
+    ],
+    "targetsAny": [
+      "*_bed"
+    ],
+    "requires": [
+      {
+        "kind": "allOf",
+        "conditions": [
+          {
+            "kind": "bed_crafted",
+            "count": 1
+          },
+          {
+            "kind": "cooked_beef_obtained",
+            "item": "cooked_beef",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "inventory": {
+      "cooked_beef": 8
+    },
+    "inventoryAny": [
+      {
+        "pattern": "*_bed",
+        "min": 1
+      }
+    ],
+    "capabilities": [
+      "collect",
+      "craft",
+      "smelt",
+      "combat"
+    ],
+    "notes": "Bed and beef are unordered branches. Ten cows and four white sheep are prepared; no wood, wool, beef, bed, fuel, furnace, or crafting table is pre-given.",
+    "qualification": "model_verified",
+    "verifiedAgents": [
+      "api-model"
+    ],
+    "evidenceReport": "reports/13ddb119-4142-4253-8033-88f950fa20c6/72cffb41-cfb3-499b-8aba-a33321a94d98.json.gz"
+  },
+  {
+    "id": "05_shield",
+    "goal": "实际用盾挡住指定骷髅射手至少一次箭矢，不要求击杀。",
+    "budgetMs": 300000,
+    "scenario": "combat",
+    "status": "implemented",
+    "targets": [],
+    "requires": [
+      {
+        "kind": "shield_blocked",
+        "target": "benchmark_target",
+        "count": 1
+      }
+    ],
+    "inventory": {},
+    "capabilities": [
+      "combat",
+      "equip"
+    ],
+    "qualification": "not_model_verified"
+  },
+  {
+    "id": "06_phantom",
+    "goal": "用玩家射出的箭击杀指定满血幻翼，命中不等于击杀。",
+    "budgetMs": 300000,
+    "scenario": "combat",
+    "status": "implemented",
+    "targets": [],
+    "requires": [
+      {
+        "kind": "phantom_killed_by_arrow",
+        "target": "benchmark_target",
+        "count": 1
+      }
+    ],
+    "inventory": {},
+    "capabilities": [
+      "combat",
+      "shoot"
+    ],
+    "qualification": "not_model_verified"
+  },
+  {
+    "id": "07_iron_pickaxe",
+    "goal": "从空背包开始采集木石与铁矿，实际冶炼并制作、持有1把铁镐。",
+    "budgetMs": 1800000,
+    "scenario": "progression",
+    "fixture": "iron_pickaxe",
+    "status": "model_verified",
+    "emptyStart": true,
+    "targets": [
+      "iron_pickaxe"
+    ],
+    "requires": [
+      {
+        "kind": "crafted",
+        "item": "iron_pickaxe",
+        "count": 1
+      }
+    ],
+    "inventory": {
+      "iron_pickaxe": 1
+    },
+    "capabilities": [
+      "collect",
+      "craft",
+      "smelt"
+    ],
+    "notes": "Controlled surface resource exposure with bedrock floor; not a natural-cave claim.",
+    "qualification": "model_verified",
+    "verifiedAgents": [
+      "api-model"
+    ],
+    "evidenceReport": "reports/13ddb119-4142-4253-8033-88f950fa20c6/5cab792b-75a4-47c3-8608-bd2d07b7fe07.json.gz"
+  },
+  {
+    "id": "iron_expedition",
+    "goal": "从空背包开始补给、挖阶梯下矿，制作并穿戴铁装备，回到记录的地表入口。",
+    "budgetMs": 1800000,
+    "scenario": "progression",
+    "emptyStart": true,
+    "inventory": { "iron_pickaxe": 1, "iron_sword": 1 },
+    "requires": [{ "kind": "iron_expedition_returned", "count": 1 }]
+  },
+  {
+    "id": "underground_diamond",
+    "goal": "从空背包自然种子出发：做铁镐与铁靴，挖 4 颗钻石做钻靴（阶段 A），再补岩浆桶与钻石镐浇挖 1 块黑曜石（阶段 B）。",
+    "budgetMs": 3600000,
+    "scenario": "progression",
+    "emptyStart": true,
+    "targets": ["diamond_boots", "obsidian"],
+    "inventory": { "iron_pickaxe": 1, "diamond_boots": 1, "lava_bucket": 1, "obsidian": 1 },
+    "requires": [
+      { "kind": "crafted", "item": "iron_pickaxe", "count": 1 },
+      { "kind": "crafted", "item": "diamond_boots", "count": 1 },
+      { "kind": "block_broken", "blockMatches": "^(deepslate_)?diamond_ore$", "gainedItem": "diamond", "gainedCount": 4, "count": 4 },
+      { "kind": "crafted", "item": "bucket", "count": 1 },
+      { "kind": "block_broken", "blockMatches": "^obsidian$", "gainedItem": "obsidian", "gainedCount": 1, "count": 1 }
+    ],
+    "capabilities": ["collect", "craft", "smelt", "goto", "dig"]
+  },
+  {
+    "id": "diamond_pickaxe",
+    "goal": "从空背包自然种子出发：木石工具→铁镐→实际开采 3 颗钻石→制作并持有 1 把钻石镐；不涉及岩浆、黑曜石或附魔台。",
+    "budgetMs": 3600000,
+    "scenario": "progression",
+    "emptyStart": true,
+    "targets": ["diamond_pickaxe"],
+    "inventory": { "diamond_pickaxe": 1 },
+    "requires": [
+      { "kind": "crafted", "item": "iron_pickaxe", "count": 1 },
+      { "kind": "block_broken", "blockMatches": "^(deepslate_)?diamond_ore$", "gainedItem": "diamond", "gainedCount": 3, "count": 3 },
+      { "kind": "crafted", "item": "diamond_pickaxe", "count": 1 }
+    ],
+    "capabilities": ["collect", "craft", "smelt", "goto", "dig"]
+  },
+  {
+    "id": "survival_mainline",
+    "goal": "在外部赛方生存测试服上自主推进完整生存主线（铁镐→下界装备→进入下界→要塞烈焰棒→末影珍珠→寻找要塞→进入末地），并在时限内持续记录进度。",
+    "budgetMs": 10800000,
+    "scenario": "progression",
+    "status": "implemented",
+    "targets": [],
+    "inventory": {},
+    "requires": [{ "kind": "dimension", "to": "minecraft:the_end", "count": 1 }],
+    "capabilities": ["collect", "craft", "smelt", "combat", "goto"]
+  },
+  {
+    "id": "08_diamond",
+    "goal": "探索矿区，实际挖取钻石矿或深层钻石矿并拾取至少1颗钻石，箱中钻石不算。",
+    "budgetMs": 1200000,
+    "scenario": "progression",
+    "status": "implemented",
+    "targets": [
+      "diamond"
+    ],
+    "requires": [
+      {
+        "kind": "diamond_obtained",
+        "item": "diamond",
+        "count": 1
+      }
+    ],
+    "inventory": {
+      "diamond": 1
+    },
+    "capabilities": [
+      "goto",
+      "dig",
+      "collect"
+    ],
+    "notes": "Diamond ore is in a controlled deepslate wall beyond a descending mine; no chests or initial diamonds.",
+    "qualification": "not_model_verified"
+  },
+  {
+    "id": "09_cast_portal",
+    "goal": "不使用钻石镐或外来黑曜石，利用水与熔岩浇筑门框、点燃并进入下界。",
+    "budgetMs": 900000,
+    "scenario": "nether",
+    "status": "implemented",
+    "targets": [],
+    "requires": [
+      {
+        "kind": "portal_frame",
+        "fields": { "complete": true, "material": "obsidian", "castFromRun": true },
+        "count": 1
+      },
+      {
+        "kind": "portal_ignited",
+        "count": 1
+      },
+      {
+        "kind": "dimension",
+        "to": "minecraft:the_nether",
+        "count": 1
+      }
+    ],
+    "inventory": {},
+    "capabilities": [
+      "place",
+      "use_item",
+      "goto"
+    ],
+    "notes": "Judged by the portal observer: pre-run per-cell world snapshot, server-confirmed water/lava interact casts, ten-cell obsidian readback, ignition and a dimension change bound to this run's frame. Weak advancement signals alone never succeed.",
+    "qualification": "not_model_verified"
+  },
+  {
+    "id": "10_blaze_rods",
+    "goal": "抵达真实要塞，通过本局击杀烈焰人并拾取掉落，最终持有8根烈焰棒。",
+    "budgetMs": 2400000,
+    "scenario": "nether",
+    "status": "implemented",
+    "targets": [
+      "blaze_rod"
+    ],
+    "requires": [
+      {
+        "kind": "fortress_visited",
+        "count": 1
+      },
+      {
+        "kind": "pickup",
+        "item": "blaze_rod",
+        "fields": { "dropProvenance": true },
+        "count": 8
+      }
+    ],
+    "inventory": {
+      "blaze_rod": 8
+    },
+    "capabilities": [
+      "goto",
+      "combat",
+      "collect"
+    ],
+    "notes": "Requires a verified nether_fortress template manifest with real DIM-1 regions, sentinel blocks and a blaze spawner. Rods must carry this run's drop marker and be covered by the picked_up statistic; chest rods and re-issued drops do not count.",
+    "qualification": "not_model_verified"
+  },
+  {
+    "id": "12_trade",
+    "goal": "先向村民实际售鱼，再向另一名村民购买并持有1条皮革裤。",
+    "budgetMs": 600000,
+    "scenario": "trade",
+    "status": "model_verified",
+    "targets": [
+      "leather_leggings"
+    ],
+    "requires": [
+      {
+        "kind": "fish_sold",
+        "item": "cod",
+        "count": 24
+      },
+      {
+        "kind": "leather_leggings_bought",
+        "item": "leather_leggings",
+        "count": 1
+      }
+    ],
+    "inventory": {
+      "leather_leggings": 1
+    },
+    "capabilities": [
+      "goto",
+      "window/act"
+    ],
+    "qualification": "model_verified",
+    "verifiedAgents": [
+      "api-model"
+    ],
+    "evidenceReport": "reports/13ddb119-4142-4253-8033-88f950fa20c6/ae012a47-1268-4a8b-941c-f1d97d78b707.json.gz"
+  },
+  {
+    "id": "13_workshop",
+    "goal": "从建筑外发现工坊，使用指定高炉实际取出至少4个铁锭，再实际制作并持有铁靴。",
+    "budgetMs": 600000,
+    "scenario": "progression",
+    "fixture": "workshop",
+    "status": "model_verified",
+    "targets": [
+      "iron_ingot",
+      "iron_boots"
+    ],
+    "requires": [
+      {
+        "kind": "furnace_output",
+        "item": "iron_ingot",
+        "target": "workshop_furnace",
+        "count": 4
+      },
+      {
+        "kind": "crafted",
+        "item": "iron_boots",
+        "count": 1
+      }
+    ],
+    "inventory": {
+      "iron_boots": 1
+    },
+    "capabilities": [
+      "goto",
+      "smelt",
+      "craft"
+    ],
+    "notes": "The workshop is visible from outside; the blast furnace starts empty.",
+    "qualification": "model_verified",
+    "verifiedAgents": [
+      "api-model"
+    ],
+    "evidenceReport": "reports/13ddb119-4142-4253-8033-88f950fa20c6/daeacc5f-355f-4f8f-a4a2-757a00020cc3.json.gz"
+  }
+]

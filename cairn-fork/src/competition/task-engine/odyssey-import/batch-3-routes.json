@@ -1,0 +1,193 @@
+{
+  "batch": "batch-3-routes",
+  "routes": [
+    {
+      "id": "route:diamond-resource-chain",
+      "contentStatus": "declared",
+      "title": "Diamond resource progression",
+      "achievementIds": [
+        "minecraft:story/mine_diamond"
+      ],
+      "stageIds": [
+        "stage:story/mine_diamond"
+      ],
+      "stages": [
+        {
+          "stageId": "stage:story/mine_diamond",
+          "achievementId": "minecraft:story/mine_diamond",
+          "order": 1,
+          "target": {
+            "kind": "item",
+            "item": "minecraft:diamond",
+            "quantity": 1
+          },
+          "intent": "Obtain a diamond; the advancement's original inventory criterion remains authoritative."
+        }
+      ],
+      "sources": [
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/pre_tool.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "pre_tool.json lists iron_pickaxe as the mining tool prerequisite for diamond; converted to a declared route target."
+        },
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/func.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "func.json routes diamond to the mine family; converted to a declared route."
+        },
+        {
+          "document": "docs/project/odyssey-skill-library-integration-2026-11-19.md",
+          "revision": "sha256:37ba522575bec438146112bcfa7fbb22e26bd7df7ea2d10c8cb886b1714dda32",
+          "license": null,
+          "adaptation": "Conversion contract for the Odyssey import batches; this route is a declared entry with no execution claim."
+        },
+        {
+          "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/mine_diamond.json",
+          "revision": "sha256:68196cd79ca6fee7d2973b97a8851450e00e5ea3bdb60dd3bcea36e9c2445661",
+          "license": null,
+          "adaptation": "Original 1.21.11 advancement JSON; the inventory criterion for obtaining a diamond remains authoritative."
+        }
+      ]
+    },
+    {
+      "id": "route:diamond-gear-chain",
+      "contentStatus": "declared",
+      "title": "Diamond gear progression",
+      "achievementIds": [
+        "minecraft:story/shiny_gear"
+      ],
+      "stageIds": [
+        "stage:story/shiny_gear"
+      ],
+      "stages": [
+        {
+          "stageId": "stage:story/shiny_gear",
+          "achievementId": "minecraft:story/shiny_gear",
+          "order": 1,
+          "target": {
+            "kind": "item",
+            "item": "minecraft:diamond_boots",
+            "quantity": 1
+          },
+          "intent": "Use diamond boots as one chosen route target; the vanilla criterion retains all four diamond armor alternatives."
+        }
+      ],
+      "sources": [
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/pre_item.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "pre_item.json records the diamond boots recipe (four diamonds, crafting table required); converted to a declared route target."
+        },
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/func.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "func.json routes diamond_boots to the craft family; converted to a declared route."
+        },
+        {
+          "document": "docs/project/odyssey-skill-library-integration-2026-11-19.md",
+          "revision": "sha256:37ba522575bec438146112bcfa7fbb22e26bd7df7ea2d10c8cb886b1714dda32",
+          "license": null,
+          "adaptation": "Conversion contract for the Odyssey import batches; this route is a declared entry with no execution claim."
+        },
+        {
+          "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/shiny_gear.json",
+          "revision": "sha256:65aac556246759c56690bfac86611df1b03ef23176352c5bcbf3722f1db1f41c",
+          "license": null,
+          "adaptation": "Original 1.21.11 advancement JSON; the vanilla criterion accepts any diamond armor piece and remains authoritative."
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "schemaVersion": "1.0.0",
+      "id": "stage:story/mine_diamond",
+      "achievementId": "minecraft:story/mine_diamond",
+      "templateId": "template:resource-item-target",
+      "contentStatus": "declared",
+      "completion": {
+        "kind": "item",
+        "item": "minecraft:diamond",
+        "quantity": 1,
+        "scope": "current"
+      },
+      "exitCondition": null,
+      "requiredCapabilities": [],
+      "methodIds": [],
+      "sourceConstraints": [],
+      "sources": [
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/pre_tool.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "Diamond mining tool prerequisite (iron_pickaxe) converted to a declared stage target."
+        },
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/func.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "func.json routes diamond to the mine family; the declared target follows this acquisition route."
+        },
+        {
+          "document": "docs/project/odyssey-skill-library-integration-2026-11-19.md",
+          "revision": "sha256:37ba522575bec438146112bcfa7fbb22e26bd7df7ea2d10c8cb886b1714dda32",
+          "license": null,
+          "adaptation": "Conversion contract for the Odyssey import batches; no execution claim is made."
+        },
+        {
+          "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/mine_diamond.json",
+          "revision": "sha256:68196cd79ca6fee7d2973b97a8851450e00e5ea3bdb60dd3bcea36e9c2445661",
+          "license": null,
+          "adaptation": "Original 1.21.11 advancement JSON; the original inventory criterion remains authoritative."
+        }
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "stage:story/shiny_gear",
+      "achievementId": "minecraft:story/shiny_gear",
+      "templateId": "template:resource-item-target",
+      "contentStatus": "declared",
+      "completion": {
+        "kind": "item",
+        "item": "minecraft:diamond_boots",
+        "quantity": 1,
+        "scope": "current"
+      },
+      "exitCondition": null,
+      "requiredCapabilities": [],
+      "methodIds": [],
+      "sourceConstraints": [],
+      "sources": [
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/pre_item.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "Diamond boots recipe from pre_item.json (four diamonds, crafting table required) converted to a declared stage target."
+        },
+        {
+          "document": "reference/odyssey/MC-Comprehensive-Skill-Library/json/func.json",
+          "revision": "git:260303c8c0c5afd86d8b50edffb5ffac0de01d4f",
+          "license": "MIT",
+          "adaptation": "func.json routes diamond_boots to the craft family; the declared target follows this acquisition route."
+        },
+        {
+          "document": "docs/project/odyssey-skill-library-integration-2026-11-19.md",
+          "revision": "sha256:37ba522575bec438146112bcfa7fbb22e26bd7df7ea2d10c8cb886b1714dda32",
+          "license": null,
+          "adaptation": "Conversion contract for the Odyssey import batches; no execution claim is made."
+        },
+        {
+          "document": "local-test/server/versions/1.21.11/server-1.21.11.jar!/data/minecraft/advancement/story/shiny_gear.json",
+          "revision": "sha256:65aac556246759c56690bfac86611df1b03ef23176352c5bcbf3722f1db1f41c",
+          "license": null,
+          "adaptation": "Original 1.21.11 advancement JSON; the vanilla criterion retains all four diamond armor alternatives (helmet, chestplate, leggings, boots)."
+        }
+      ]
+    }
+  ]
+}

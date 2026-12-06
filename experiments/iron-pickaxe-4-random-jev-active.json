@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": "iron-pickaxe-4-random-jev-active",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "timeoutMs": 900000
+  },
+  "execution": { "concurrency": 1, "onFailure": "continue", "observerMode": true },
+  "experiments": [
+    { "id": "random-1", "seed": "-3607455393703557456" },
+    { "id": "random-2", "seed": "-8480534197118733424" },
+    { "id": "random-3", "seed": "4036428298593616953" },
+    { "id": "random-4", "seed": "-4554507011264194099" }
+  ]
+}

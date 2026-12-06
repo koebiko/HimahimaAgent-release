@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": "deterministic-iron-pickaxe-2-random",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "timeoutMs": 600000
+  },
+  "execution": { "concurrency": 1, "onFailure": "continue" },
+  "experiments": [
+    { "id": "random-1", "seed": "6302748053718093081" },
+    { "id": "random-2", "seed": "7256219108892499693" }
+  ]
+}

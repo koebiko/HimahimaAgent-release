@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "name": "iron-pickaxe-1h-single-seed-decider4b",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "jevModel": "decider-4b",
+    "timeoutMs": 3600000
+  },
+  "execution": { "concurrency": 1, "onFailure": "stop", "observerMode": true },
+  "experiments": [
+    { "id": "random-replay", "seed": "-3607455393703557456" }
+  ]
+}

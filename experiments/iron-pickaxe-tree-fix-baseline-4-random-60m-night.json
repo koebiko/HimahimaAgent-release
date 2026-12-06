@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "name": "iron-pickaxe-tree-fix-baseline-4-random-60m-night",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "jevModel": "decider-4b",
+    "maxAttempts": 1800,
+    "timeoutMs": 3600000,
+    "worldTime": 13000
+  },
+  "execution": { "concurrency": 1, "onFailure": "continue" },
+  "experiments": [
+    { "id": "tree-fix-night-regression", "seed": "-8751538057784073345" },
+    { "id": "tree-fix-random-2", "seed": "-8480534197118733424" },
+    { "id": "tree-fix-random-3", "seed": "4036428298593616953" },
+    { "id": "tree-fix-random-4", "seed": "-4554507011264194099" }
+  ]
+}

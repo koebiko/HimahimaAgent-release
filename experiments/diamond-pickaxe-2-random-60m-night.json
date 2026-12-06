@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "name": "diamond-pickaxe-2-random-60m-night",
+  "defaults": {
+    "task": "diamond_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "jevActionPolicy": "active",
+    "jevModel": "decider-4b",
+    "maxAttempts": 6000,
+    "timeoutMs": 3600000,
+    "worldTime": 13000
+  },
+  "execution": { "concurrency": 1, "onFailure": "continue" },
+  "experiments": [
+    { "id": "diamond-pickaxe-night-1", "seed": "-8751538057784073345" },
+    { "id": "diamond-pickaxe-random-2", "seed": "-8480534197118733424" }
+  ]
+}

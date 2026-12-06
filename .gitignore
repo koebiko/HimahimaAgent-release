@@ -1,0 +1,62 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+keys.json
+config.json
+*.pem
+*.key
+*.pfx
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local test server runtime (JRE, server jars, world data)
+local-test/
+
+# Read-only reference clones (nested git repos)
+reference/
+
+# Personal study materials and papers
+learning-records/
+lessons/
+research/
+*.pdf
+
+# Logs and scratch files
+cairn-fork/mcbot-resource-locks/
+*.log
+logs/
+tmp/
+tmp-*
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+
+# Remote experiment connection settings (machine-local)
+/tools/remote.local.json
+
+# Agent worktrees, review snapshots, and experiment outputs (local scratch)
+.worktrees/
+.review-*/
+reports/
+deliverables/
+datasets/
+/MC-training-data-handoff-*
+
+# Locally supplied game API and catalog sources
+/mc-agent-api/
+/docs/rules/
+/cairn-fork/src/competition/achievement-catalog/rules-metadata.json
+/cairn-fork/src/competition/achievement-catalog/verification.json
+/cairn-fork/src/competition/task-engine/odyssey-import/validation-report.json
+/cairn-fork/fabric-client/src/test/resources/nav-recordings/
+/cairn-fork/fabric-client/src/test/resources/motion/gaze-legacy-replay.json

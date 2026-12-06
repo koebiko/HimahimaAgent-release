@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": "async-4b-jev-iron-pickaxe",
+  "defaults": {
+    "task": "07_iron_pickaxe",
+    "agent": "task-engine",
+    "profile": "qwen3-14b",
+    "localSkillController": "tinyjev",
+    "timeoutMs": 600000
+  },
+  "execution": { "concurrency": 1, "onFailure": "continue" },
+  "experiments": [
+    { "id": "open-ground", "seed": "1001" },
+    { "id": "shore-backtracking", "seed": "3009299044136593779" },
+    { "id": "shallow-water", "seed": "940324587379329165" },
+    { "id": "dry-land-search", "seed": "2377619195698407566" }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "profiles": {
+    "competition-local": "./config.competition-local.json"
+  }
+}

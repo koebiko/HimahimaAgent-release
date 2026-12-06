@@ -1,0 +1,51 @@
+{
+  "_provenance": {
+    "source": "minecraft.wiki 熔炉·燃料效率表（Java Edition）+ 仓库 src/state/materials.js DEFAULT_FUEL_TICKS",
+    "gameVersion": "1.21.11",
+    "note": "mcdata 与 vanilla datapack 都不提供燃料热值（硬编码在 AbstractFurnaceBlockEntity），故本表为 wiki/仓库合并口径，非官方 JSON。itemsPerUnit = burnTicks / 200（每件 200 刻），保留原始小数。",
+    "retrievedAt": "2026-11-18"
+  },
+  "tickPerItem": 200,
+  "fuels": {
+    "lava_bucket": { "burnTicks": 20000, "itemsPerUnit": 100, "kind": "exact" },
+    "coal_block": { "burnTicks": 16000, "itemsPerUnit": 80, "kind": "exact" },
+    "dried_kelp_block": { "burnTicks": 4000, "itemsPerUnit": 20, "kind": "exact" },
+    "blaze_rod": { "burnTicks": 2400, "itemsPerUnit": 12, "kind": "exact" },
+    "coal": { "burnTicks": 1600, "itemsPerUnit": 8, "kind": "exact" },
+    "charcoal": { "burnTicks": 1600, "itemsPerUnit": 8, "kind": "exact" },
+    "oak_boat": { "burnTicks": 1200, "itemsPerUnit": 6, "kind": "exact" },
+    "bamboo_raft": { "burnTicks": 1200, "itemsPerUnit": 6, "kind": "exact" },
+    "oak_chest_boat": { "burnTicks": 1200, "itemsPerUnit": 6, "kind": "exact" }
+  },
+  "patterns": {
+    "_boat": { "burnTicks": 1200, "itemsPerUnit": 6, "kind": "exact" },
+    "_chest_boat": { "burnTicks": 1200, "itemsPerUnit": 6, "kind": "exact" },
+    "_log": { "burnTicks": 300, "itemsPerUnit": 1.5, "kind": "fractional" },
+    "_wood": { "burnTicks": 300, "itemsPerUnit": 1.5, "kind": "fractional" },
+    "_stem": { "burnTicks": 300, "itemsPerUnit": 1.5, "kind": "fractional" },
+    "_hyphae": { "burnTicks": 300, "itemsPerUnit": 1.5, "kind": "fractional" },
+    "_planks": { "burnTicks": 300, "itemsPerUnit": 1.5, "kind": "fractional" },
+    "_sapling": { "burnTicks": 100, "itemsPerUnit": 0.5, "kind": "fractional" },
+    "_slab": { "burnTicks": 150, "itemsPerUnit": 0.75, "kind": "fractional" }
+  },
+  "exactOthers": {
+    "crafting_table": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "bookshelf": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "chest": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "trapped_chest": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "barrel": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "loom": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "composter": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "fletching_table": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "cartography_table": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "smithing_table": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "lectern": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "jukebox": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "note_block": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "bamboo_block": { "burnTicks": 300, "itemsPerUnit": 1.5 },
+    "stick": { "burnTicks": 100, "itemsPerUnit": 0.5 },
+    "bowl": { "burnTicks": 100, "itemsPerUnit": 0.5 },
+    "scaffolding": { "burnTicks": 50, "itemsPerUnit": 0.25 },
+    "bamboo": { "burnTicks": 50, "itemsPerUnit": 0.25 }
+  }
+}

@@ -1,0 +1,11 @@
+/runtime/
+/reports/
+/artifacts/
+/.bundler-cache/
+/templates/*/server/
+!/templates/nether-fortress-1.21.11-20261114h/server/
+/config.local.json
+/config.task-engine.local.json
+/config.task-engine.noai.local.json
+/config.task-engine.replan.local.json
+/profiles.local.json

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "verified": true,
+  "status": "verified",
+  "templateHash": "bd0d6de9a97889e9d14e9c0fb72be8e17a8510643086537934304f5a9383c1f7",
+  "templateHashScope": "world-directory-v1",
+  "hashScope": "world",
+  "levelName": "nether-fortress-world",
+  "structure": "minecraft:fortress",
+  "dimension": "minecraft:the_nether",
+  "origin": [
+    -135.5,
+    74,
+    -416.5
+  ],
+  "respawn": [
+    -136,
+    74,
+    -417
+  ],
+  "bounds": {
+    "min": [
+      -273,
+      32,
+      -473
+    ],
+    "max": [
+      -17,
+      93,
+      -305
+    ]
+  },
+  "sceneBounds": {
+    "min": [
+      -273,
+      32,
+      -473
+    ],
+    "max": [
+      -17,
+      93,
+      -305
+    ]
+  },
+  "fortress": {
+    "structure": "minecraft:fortress",
+    "chunk": [
+      -9,
+      -25
+    ],
+    "pieceCount": 135,
+    "pieceTypes": {
+      "minecraft:nebcr": 5,
+      "minecraft:nebs": 15,
+      "minecraft:nerc": 4,
+      "minecraft:nece": 1,
+      "minecraft:nemt": 2,
+      "minecraft:nescrt": 10,
+      "minecraft:nesr": 3,
+      "minecraft:nesc": 59,
+      "minecraft:nescsc": 5,
+      "minecraft:nebef": 14,
+      "minecraft:nesclt": 10,
+      "minecraft:neccs": 3,
+      "minecraft:nectb": 2,
+      "minecraft:necsr": 2
+    },
+    "bounds": {
+      "min": [
+        -257,
+        48,
+        -457
+      ],
+      "max": [
+        -33,
+        77,
+        -321
+      ]
+    },
+    "chunkCount": 135,
+    "pregeneratedChunks": 49,
+    "blockSample": {
+      "block": "minecraft:nether_bricks",
+      "pos": [
+        -142,
+        52,
+        -389
+      ],
+      "piece": "minecraft:nebcr",
+      "commandCheck": true,
+      "examined": 623,
+      "candidateCount": 240,
+      "samples": [
+        {
+          "block": "minecraft:nether_bricks",
+          "pos": [
+            -142,
+            52,
+            -389
+          ],
+          "piece": "minecraft:nebcr",
+          "commandCheck": true
+        },
+        {
+          "block": "minecraft:nether_bricks",
+          "pos": [
+            -133,
+            52,
+            -398
+          ],
+          "piece": "minecraft:nebcr",
+          "commandCheck": true
+        },
+        {
+          "block": "minecraft:nether_bricks",
+          "pos": [
+            -133,
+            52,
+            -383
+          ],
+          "piece": "minecraft:nebcr",
+          "commandCheck": true
+        },
+        {
+          "block": "minecraft:nether_bricks",
+          "pos": [
+            -127,
+            52,
+            -389
+          ],
+          "piece": "minecraft:nebcr",
+          "commandCheck": true
+        },
+        {
+          "block": "minecraft:nether_bricks",
+          "pos": [
+            -135,
+            52,
+            -364
+          ],
+          "piece": "minecraft:nebs",
+          "commandCheck": true
+        }
+      ]
+    }
+  },
+  "blazeArea": {
+    "pos": [
+      -146,
+      60,
+      -398
+    ],
+    "entityIds": [
+      "minecraft:blaze"
+    ],
+    "chunk": [
+      -10,
+      -25
+    ],
+    "commandCheck": true,
+    "commandDataConfirmsBlaze": true,
+    "airCells": {
+      "air": 209,
+      "hazard": 0
+    },
+    "block": "minecraft:spawner",
+    "natural": true,
+    "provenance": "server_world_readback:block_entity",
+    "spawnDataEntityId": "minecraft:blaze"
+  },
+  "safeOrigin": {
+    "origin": [
+      -135.5,
+      74,
+      -416.5
+    ],
+    "respawn": [
+      -136,
+      74,
+      -417
+    ],
+    "feet": {
+      "name": "minecraft:air",
+      "source": "server_command"
+    },
+    "head": {
+      "name": "minecraft:air",
+      "source": "server_command"
+    },
+    "floor": {
+      "name": "minecraft:netherrack",
+      "source": "server_command"
+    },
+    "air": {
+      "air": 140,
+      "hazard": 0
+    },
+    "commandCheck": {
+      "feet": true,
+      "floor": true
+    }
+  },
+  "safeLanding": {
+    "checked": true,
+    "pos": [
+      -135.5,
+      74,
+      -416.5
+    ],
+    "respawn": [
+      -136,
+      74,
+      -417
+    ],
+    "feet": "minecraft:air",
+    "head": "minecraft:air",
+    "floor": "minecraft:netherrack",
+    "source": "server_world_readback",
+    "commandChecks": {
+      "feet": true,
+      "floor": true
+    },
+    "airCells": {
+      "air": 140,
+      "hazard": 0
+    }
+  },
+  "sentinelBlocks": [
+    {
+      "pos": [
+        -142,
+        52,
+        -389
+      ],
+      "name": "minecraft:nether_bricks",
+      "dimension": "minecraft:the_nether",
+      "source": "server_world_readback",
+      "commandCheck": true,
+      "piece": "minecraft:nebcr"
+    },
+    {
+      "pos": [
+        -133,
+        52,
+        -398
+      ],
+      "name": "minecraft:nether_bricks",
+      "dimension": "minecraft:the_nether",
+      "source": "server_world_readback",
+      "commandCheck": true,
+      "piece": "minecraft:nebcr"
+    },
+    {
+      "pos": [
+        -133,
+        52,
+        -383
+      ],
+      "name": "minecraft:nether_bricks",
+      "dimension": "minecraft:the_nether",
+      "source": "server_world_readback",
+      "commandCheck": true,
+      "piece": "minecraft:nebcr"
+    },
+    {
+      "pos": [
+        -127,
+        52,
+        -389
+      ],
+      "name": "minecraft:nether_bricks",
+      "dimension": "minecraft:the_nether",
+      "source": "server_world_readback",
+      "commandCheck": true,
+      "piece": "minecraft:nebcr"
+    },
+    {
+      "pos": [
+        -135,
+        52,
+        -364
+      ],
+      "name": "minecraft:nether_bricks",
+      "dimension": "minecraft:the_nether",
+      "source": "server_world_readback",
+      "commandCheck": true,
+      "piece": "minecraft:nebs"
+    }
+  ]
+}
